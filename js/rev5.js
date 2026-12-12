@@ -14,7 +14,7 @@ var CH={
  youtube:{slug:'canais/youtube',json:'youtube',tipo:'youtube',nome:'YouTube',logo:'youtube',
   frase:'Roteiro, gravação no nosso estúdio, edição, miniatura, SEO e publicação do seu canal.',
   lead:'Do roteiro à análise de desempenho: a gente cuida do canal inteiro, com gravação no nosso estúdio em Porto Velho.',
-  passos:[['Roteiro e pauta','Ideia, estrutura e pauta de cada vídeo.'],['Gravação no estúdio','Duas salas próprias em Porto Velho.'],['Edição de vídeo','Corte, ritmo, áudio e cor.'],['Miniatura','A thumbnail de cada vídeo.'],['Título, descrição e SEO','Texto de publicação pensado para ser encontrado.'],['Publicação','O vídeo vai ao ar com o texto pronto.'],['Cortes para Shorts e Reels','Trechos curtos do vídeo longo.'],['Análise de desempenho','Leitura do que funcionou, para o próximo vídeo.']],
+  passos:[['Roteiro e pauta','Ideia, estrutura e pauta de cada vídeo.'],['Gravação no estúdio','Três salas próprias em Porto Velho.'],['Edição de vídeo','Corte, ritmo, áudio e cor.'],['Miniatura','A thumbnail de cada vídeo.'],['Título, descrição e SEO','Texto de publicação pensado para ser encontrado.'],['Publicação','O vídeo vai ao ar com o texto pronto.'],['Cortes para Shorts e Reels','Trechos curtos do vídeo longo.'],['Análise de desempenho','Leitura do que funcionou, para o próximo vídeo.']],
   entreg:['Vídeo editado','Miniatura','Texto de publicação (título e descrição)','Cortes curtos']},
  instagram:{slug:'canais/instagram',json:'instagram',tipo:'instagram',nome:'Instagram',logo:'instagram',
   frase:'Reels, posts, carrosséis e cards, com cortes de vídeo e estratégia de conteúdo.',

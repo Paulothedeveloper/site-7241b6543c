@@ -109,8 +109,11 @@ function booking(){
   var slots=$('#slots'),h=['09:00','10:00','11:00','13:00','14:00','15:00','16:00','17:00'];
   slots.innerHTML=h.map(function(t,i){return '<label><input type="radio" name="slot" value="'+t+'"'+(i===1?' checked':'')+(i===3?' disabled':'')+'><span>'+t+'</span></label>'}).join('');
   var d=new Date();d.setDate(d.getDate()+3);$('#bDia').value=d.toISOString().slice(0,10);
-  function tot(){$('#bTot').textContent='R$ '+(250*parseInt($('#bH').value,10)).toLocaleString('pt-BR')}
-  $('#bH').addEventListener('change',tot);tot();
+  var PRECO_HORA=250,PRECO_EP=500;
+  function tot(){var pod=$('#bModo').value==='podcast';$('#bHWrap').hidden=pod;$('#bEpWrap').hidden=!pod;
+    var v=pod?PRECO_EP*parseInt($('#bEp').value,10):PRECO_HORA*parseInt($('#bH').value,10);
+    $('#bTot').textContent='R$ '+v.toLocaleString('pt-BR')}
+  ['#bH','#bModo','#bEp','#bFmt'].forEach(function(q){$(q).addEventListener('change',tot)});tot();
   $('#book').addEventListener('submit',function(e){e.preventDefault();$('#bOk').classList.add('on')});
 }
 /* formulário */

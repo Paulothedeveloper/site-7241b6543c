@@ -23,7 +23,7 @@ window.MOCK={
  services:[
   {t:'Crescimento e comercial',d:'Tráfego, Google Meu Negócio, CRM e automação.',x:['Estratégia comercial e tráfego pago','Google Meu Negócio e Analytics','CRM e automação comercial sob medida','Do primeiro clique ao fechamento, com processo claro']},
   {t:'IA e tecnologia',d:'Atendimento no WhatsApp, sites e software sob medida.',x:['Chatwoot, bots e agentes de IA no WhatsApp','Sites de alta conversão e landing pages','Apps e software sob medida para a sua empresa','Integração com o Portal do cliente (Mentors OS)']},
-  {t:'Audiovisual e estúdio',d:'Filme, foto e estúdio em Porto Velho.',x:['Filmmaker, videomaker, comerciais e fotografia','Cobertura de eventos e casamentos','Podcasts, cursos e gravações em estúdio','Locação das duas salas por R$ 250/hora']},
+  {t:'Audiovisual e estúdio',d:'Filme, foto e estúdio em Porto Velho.',x:['Filmmaker, videomaker, comerciais e fotografia','Cobertura de eventos e casamentos','Podcasts, cursos e gravações em estúdio','Locação das três salas por R$ 250/hora']},
   {t:'Marca e conteúdo',d:'Identidade visual, posicionamento e direção criativa.',x:['Branding, identidade visual e design','Posicionamento para empresas e pessoa física','Direção criativa para blogueiras e creators']},
   {t:'Vídeo com IA',d:'Do roteiro ao render, com direção humana.',x:['Roteiro e storyboard','Imagens e vídeo generativos','Voz e dublagem','Montagem final com revisão humana']}
  ],
