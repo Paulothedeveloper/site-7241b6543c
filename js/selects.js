@@ -18,7 +18,7 @@ function build(native,kind){
   var scrim=el('div','cs-scrim');scrim.hidden=true;
   native.parentNode.insertBefore(root,native);root.appendChild(native);root.appendChild(btn);root.appendChild(scrim);root.appendChild(panel);hide(native);
   var api={root:root,btn:btn,panel:panel,close:null,open:null};
-  function place(){if(innerWidth<=700){panel.style.cssText='';return}var r=btn.getBoundingClientRect();panel.style.cssText='position:absolute;left:'+(r.left+scrollX)+'px;top:'+(r.bottom+scrollY+6)+'px;width:'+r.width+'px;right:auto'}
+  function place(){if(innerWidth<=700||innerHeight<=500){panel.style.cssText='';return}var r=btn.getBoundingClientRect();panel.style.cssText='position:absolute;left:'+(r.left+scrollX)+'px;top:'+(r.bottom+scrollY+6)+'px;width:'+r.width+'px;right:auto'}
   function setOpen(o,quiet){
     if(o===!panel.hidden)return;
     if(o){closeAll(api);document.body.appendChild(panel);place();panel.hidden=false;scrim.hidden=false;void panel.offsetWidth;root.classList.add('open');panel.classList.add('open');openC=api}

@@ -100,7 +100,7 @@ function pins(){
 }
 
 /* ================= 5. mapa de Porto Velho ================= */
-var ADDR='R. da Beira, 6191, Porto Velho, RO',Q=encodeURIComponent(ADDR);
+var ADDR='R. da Beira, 6191, Sala 07 - Nova Porto Velho, Porto Velho - RO, 76820-007',Q=encodeURIComponent(ADDR);
 var URL_MAPS='https://www.google.com/maps/search/?api=1&query='+Q,URL_DIR='https://www.google.com/maps/dir/?api=1&destination='+Q;
 var NS='http://www.w3.org/2000/svg';
 function fmtKm(k){return k==null?'—':String(k).replace('.',',')+' km'}
