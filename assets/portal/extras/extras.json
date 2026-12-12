@@ -1,0 +1,574 @@
+[
+ {
+  "id": "cliente-aprovacao",
+  "lado": "cliente",
+  "titulo": "Aprovar a entrega ou pedir ajustes",
+  "legenda_de_beneficio": "Veja a entrega, aprove com um clique ou peça ajustes com observação, sem trocar mensagem solta.",
+  "rotulo": "Tela real do portal, dados de demonstração",
+  "desktop": "assets/portal/extras/cliente-aprovacao-desktop.webp",
+  "desktop_px": [
+   1440,
+   900
+  ],
+  "mobile": "assets/portal/extras/cliente-aprovacao-mobile.webp",
+  "mobile_px": [
+   780,
+   1688
+  ],
+  "destaques": [
+   {
+    "x": 0.1431,
+    "y": 0.7182,
+    "w": 0.0967,
+    "h": 0.0489,
+    "texto": "Aprovar a entrega em um clique"
+   },
+   {
+    "x": 0.2467,
+    "y": 0.7182,
+    "w": 0.0734,
+    "h": 0.0489,
+    "texto": "Pedir ajuste com observação"
+   },
+   {
+    "x": 0.1431,
+    "y": 0.3809,
+    "w": 0.0821,
+    "h": 0.0489,
+    "texto": "Link para ver a entrega"
+   }
+  ],
+  "destaques_mobile": [
+   {
+    "x": 0.0846,
+    "y": 0.7629,
+    "w": 0.3938,
+    "h": 0.0521,
+    "texto": "Aprovar a entrega em um clique"
+   },
+   {
+    "x": 0.504,
+    "y": 0.7629,
+    "w": 0.2709,
+    "h": 0.0521,
+    "texto": "Pedir ajuste com observação"
+   },
+   {
+    "x": 0.0846,
+    "y": 0.3682,
+    "w": 0.303,
+    "h": 0.0521,
+    "texto": "Link para ver a entrega"
+   }
+  ]
+ },
+ {
+  "id": "cliente-chat-entrega",
+  "lado": "cliente",
+  "titulo": "Conversa dentro da entrega",
+  "legenda_de_beneficio": "Tire dúvidas com o estúdio na própria entrega, com todo o histórico junto do material.",
+  "rotulo": "Tela real do portal, dados de demonstração",
+  "desktop": "assets/portal/extras/cliente-chat-entrega-desktop.webp",
+  "desktop_px": [
+   1440,
+   900
+  ],
+  "mobile": "assets/portal/extras/cliente-chat-entrega-mobile.webp",
+  "mobile_px": [
+   780,
+   1688
+  ],
+  "destaques": [
+   {
+    "x": 0.6965,
+    "y": 0.5584,
+    "w": 0.0593,
+    "h": 0.0238,
+    "texto": "Conversa da entrega com o estúdio"
+   }
+  ],
+  "destaques_mobile": [
+   {
+    "x": 0.0487,
+    "y": 0.8749,
+    "w": 0.2191,
+    "h": 0.0254,
+    "texto": "Conversa da entrega com o estúdio"
+   }
+  ]
+ },
+ {
+  "id": "cliente-entregas-aguardando",
+  "lado": "cliente",
+  "titulo": "Entregas aguardando você, com link, chat e cobrança",
+  "legenda_de_beneficio": "Uma tabela mostra o que espera a sua aprovação, o link do material, as mensagens e se a cobrança está paga ou pendente.",
+  "rotulo": "Tela real do portal, dados de demonstração",
+  "desktop": "assets/portal/extras/cliente-entregas-aguardando-desktop.webp",
+  "desktop_px": [
+   1440,
+   900
+  ],
+  "mobile": "assets/portal/extras/cliente-entregas-aguardando-mobile.webp",
+  "mobile_px": [
+   780,
+   1688
+  ],
+  "destaques": [
+   {
+    "x": 0.2493,
+    "y": 0.6987,
+    "w": 0.0986,
+    "h": 0.0287,
+    "texto": "Entrega aguardando a sua aprovação"
+   },
+   {
+    "x": 0.8106,
+    "y": 0.6885,
+    "w": 0.0759,
+    "h": 0.0489,
+    "texto": "Cobrança pendente ligada à entrega"
+   },
+   {
+    "x": 0.7706,
+    "y": 0.4859,
+    "w": 0.056,
+    "h": 0.0489,
+    "texto": "Cobrança já paga"
+   }
+  ],
+  "destaques_mobile": [
+   {
+    "x": 0.0795,
+    "y": 0.9955,
+    "w": 0.364,
+    "h": 0.0045,
+    "texto": "Entrega aguardando a sua aprovação"
+   }
+  ]
+ },
+ {
+  "id": "cliente-meu-crm",
+  "lado": "cliente",
+  "titulo": "Meu CRM do cliente",
+  "legenda_de_beneficio": "Organize os seus próprios contatos e oportunidades em um funil, separado do estúdio.",
+  "rotulo": "Tela real do portal, dados de demonstração",
+  "desktop": "assets/portal/extras/cliente-meu-crm-desktop.webp",
+  "desktop_px": [
+   1440,
+   900
+  ],
+  "mobile": "assets/portal/extras/cliente-meu-crm-mobile.webp",
+  "mobile_px": [
+   780,
+   1688
+  ],
+  "destaques": [
+   {
+    "x": 0.459,
+    "y": 0.513,
+    "w": 0.093,
+    "h": 0.0193,
+    "texto": "Etapas do seu funil"
+   }
+  ],
+  "destaques_mobile": []
+ },
+ {
+  "id": "equipe-crm-quadro",
+  "lado": "equipe",
+  "titulo": "CRM em quadro com selo de proposta",
+  "legenda_de_beneficio": "Cada cartão mostra a situação da proposta, para ninguém esquecer quem está esperando resposta.",
+  "rotulo": "Tela real do portal, dados de demonstração",
+  "desktop": "assets/portal/extras/equipe-crm-quadro-desktop.webp",
+  "desktop_px": [
+   1440,
+   900
+  ],
+  "mobile": "assets/portal/extras/equipe-crm-quadro-mobile.webp",
+  "mobile_px": [
+   780,
+   1688
+  ],
+  "destaques": [
+   {
+    "x": 0.4667,
+    "y": 0.6846,
+    "w": 0.106,
+    "h": 0.0253,
+    "texto": "Selo: proposta aceita"
+   },
+   {
+    "x": 0.4667,
+    "y": 0.9411,
+    "w": 0.1149,
+    "h": 0.0253,
+    "texto": "Selo: proposta enviada"
+   }
+  ],
+  "destaques_mobile": []
+ },
+ {
+  "id": "equipe-crm-lista",
+  "lado": "equipe",
+  "titulo": "CRM em lista por etapa",
+  "legenda_de_beneficio": "Filtre por etapa e veja a proposta enviada ou aceita de cada lead sem abrir a ficha.",
+  "rotulo": "Tela real do portal, dados de demonstração",
+  "desktop": "assets/portal/extras/equipe-crm-lista-desktop.webp",
+  "desktop_px": [
+   1440,
+   900
+  ],
+  "mobile": "assets/portal/extras/equipe-crm-lista-mobile.webp",
+  "mobile_px": [
+   780,
+   1688
+  ],
+  "destaques": [
+   {
+    "x": 0.2875,
+    "y": 0.8538,
+    "w": 0.1149,
+    "h": 0.0253,
+    "texto": "Situação da proposta na lista"
+   },
+   {
+    "x": 0.2875,
+    "y": 0.6688,
+    "w": 0.106,
+    "h": 0.0253,
+    "texto": "Proposta aceita"
+   }
+  ],
+  "destaques_mobile": [
+   {
+    "x": 0.0744,
+    "y": 0.7914,
+    "w": 0.4242,
+    "h": 0.027,
+    "texto": "Situação da proposta na lista"
+   },
+   {
+    "x": 0.0744,
+    "y": 0.5275,
+    "w": 0.3915,
+    "h": 0.027,
+    "texto": "Proposta aceita"
+   }
+  ]
+ },
+ {
+  "id": "equipe-crm-propostas",
+  "lado": "equipe",
+  "titulo": "Ficha do lead com propostas e versões",
+  "legenda_de_beneficio": "Anexe PDF, Word ou PowerPoint como nova versão e mantenha o histórico de cada proposta.",
+  "rotulo": "Tela real do portal, dados de demonstração",
+  "desktop": "assets/portal/extras/equipe-crm-propostas-desktop.webp",
+  "desktop_px": [
+   1440,
+   900
+  ],
+  "mobile": "assets/portal/extras/equipe-crm-propostas-mobile.webp",
+  "mobile_px": [
+   780,
+   1688
+  ],
+  "destaques": [
+   {
+    "x": 0.7056,
+    "y": 0.6602,
+    "w": 0.1633,
+    "h": 0.0545,
+    "texto": "Enviar PDF, Word ou PowerPoint como nova versão"
+   },
+   {
+    "x": 0.7056,
+    "y": 0.5017,
+    "w": 0.1095,
+    "h": 0.0545,
+    "texto": "Prévia do arquivo sem baixar"
+   },
+   {
+    "x": 0.7056,
+    "y": 0.7237,
+    "w": 0.1086,
+    "h": 0.0545,
+    "texto": "Histórico de versões da proposta"
+   }
+  ],
+  "destaques_mobile": [
+   {
+    "x": 0.0821,
+    "y": 0.7797,
+    "w": 0.73,
+    "h": 0.0582,
+    "texto": "Prévia do arquivo sem baixar"
+   }
+  ]
+ },
+ {
+  "id": "equipe-crm-previa",
+  "lado": "equipe",
+  "titulo": "Prévia da proposta sem baixar o arquivo",
+  "legenda_de_beneficio": "Abra a proposta ali mesmo, dentro do CRM, e confira o conteúdo antes de falar com o cliente.",
+  "rotulo": "Tela real do portal, dados de demonstração",
+  "desktop": "assets/portal/extras/equipe-crm-previa-desktop.webp",
+  "desktop_px": [
+   1440,
+   900
+  ],
+  "mobile": "assets/portal/extras/equipe-crm-previa-mobile.webp",
+  "mobile_px": [
+   780,
+   1688
+  ],
+  "destaques": [
+   {
+    "x": 0.7442,
+    "y": 0.4607,
+    "w": 0.2228,
+    "h": 0.0257,
+    "texto": "Prévia do arquivo dentro do CRM"
+   }
+  ],
+  "destaques_mobile": [
+   {
+    "x": 0.2246,
+    "y": 0.736,
+    "w": 0.6564,
+    "h": 0.0274,
+    "texto": "Prévia do arquivo dentro do CRM"
+   }
+  ]
+ },
+ {
+  "id": "equipe-entregas-clientes",
+  "lado": "equipe",
+  "titulo": "Entregas de todos os clientes com selo de integridade",
+  "legenda_de_beneficio": "A mesma tela do cliente, com todos os clientes e a conferência de que cada link de entrega continua funcionando.",
+  "rotulo": "Tela real do portal, dados de demonstração",
+  "desktop": "assets/portal/extras/equipe-entregas-clientes-desktop.webp",
+  "desktop_px": [
+   1440,
+   900
+  ],
+  "mobile": "assets/portal/extras/equipe-entregas-clientes-mobile.webp",
+  "mobile_px": [
+   780,
+   1688
+  ],
+  "destaques": [
+   {
+    "x": 0.3438,
+    "y": 0.318,
+    "w": 0.1185,
+    "h": 0.0545,
+    "texto": "Conferência dos links das entregas"
+   },
+   {
+    "x": 0.1104,
+    "y": 0.6164,
+    "w": 0.0909,
+    "h": 0.0311,
+    "texto": "Selo de integridade de cada trabalho"
+   }
+  ],
+  "destaques_mobile": [
+   {
+    "x": 0.0718,
+    "y": 0.282,
+    "w": 0.3862,
+    "h": 0.0521,
+    "texto": "Conferência dos links das entregas"
+   },
+   {
+    "x": 0.0795,
+    "y": 0.72,
+    "w": 0.3356,
+    "h": 0.0332,
+    "texto": "Selo de integridade de cada trabalho"
+   }
+  ]
+ },
+ {
+  "id": "equipe-reservas-aprovacoes",
+  "lado": "equipe",
+  "titulo": "Reservas de equipamento com retirada e entrega",
+  "legenda_de_beneficio": "O pedido mostra o que foi reservado, a data e hora de retirada e de entrega, e quem decide aprova ou recusa.",
+  "rotulo": "Tela real do portal, dados de demonstração",
+  "desktop": "assets/portal/extras/equipe-reservas-aprovacoes-desktop.webp",
+  "desktop_px": [
+   1440,
+   900
+  ],
+  "mobile": "assets/portal/extras/equipe-reservas-aprovacoes-mobile.webp",
+  "mobile_px": [
+   780,
+   1688
+  ],
+  "destaques": [
+   {
+    "x": 0.125,
+    "y": 0.6473,
+    "w": 0.0377,
+    "h": 0.0173,
+    "texto": "Retirada com data e hora"
+   },
+   {
+    "x": 0.2196,
+    "y": 0.6473,
+    "w": 0.0342,
+    "h": 0.0173,
+    "texto": "Entrega (devolução) com data e hora"
+   },
+   {
+    "x": 0.7831,
+    "y": 0.6061,
+    "w": 0.0733,
+    "h": 0.0489,
+    "texto": "Aprovar ou recusar a reserva"
+   }
+  ],
+  "destaques_mobile": [
+   {
+    "x": 0.0795,
+    "y": 0.7038,
+    "w": 0.1391,
+    "h": 0.0185,
+    "texto": "Retirada com data e hora"
+   },
+   {
+    "x": 0.3189,
+    "y": 0.7038,
+    "w": 0.1261,
+    "h": 0.0185,
+    "texto": "Entrega (devolução) com data e hora"
+   },
+   {
+    "x": 0.0795,
+    "y": 0.7816,
+    "w": 0.2605,
+    "h": 0.0521,
+    "texto": "Aprovar ou recusar a reserva"
+   }
+  ]
+ },
+ {
+  "id": "equipe-reservas-devolucoes-atrasadas",
+  "lado": "equipe",
+  "titulo": "Devoluções atrasadas em destaque",
+  "legenda_de_beneficio": "Equipamento que passou do prazo aparece em vermelho, com os dias de atraso e o botão para cobrar a devolução.",
+  "rotulo": "Tela real do portal, dados de demonstração",
+  "desktop": "assets/portal/extras/equipe-reservas-devolucoes-atrasadas-desktop.webp",
+  "desktop_px": [
+   1440,
+   900
+  ],
+  "mobile": "assets/portal/extras/equipe-reservas-devolucoes-atrasadas-mobile.webp",
+  "mobile_px": [
+   780,
+   1688
+  ],
+  "destaques": [
+   {
+    "x": 0.8822,
+    "y": 0.5695,
+    "w": 0.0525,
+    "h": 0.0353,
+    "texto": "Devolução atrasada em destaque"
+   },
+   {
+    "x": 0.2075,
+    "y": 0.675,
+    "w": 0.1401,
+    "h": 0.0545,
+    "texto": "Cobrar a devolução com um toque"
+   }
+  ],
+  "destaques_mobile": [
+   {
+    "x": 0.7214,
+    "y": 0.3855,
+    "w": 0.194,
+    "h": 0.0348,
+    "texto": "Devolução atrasada em destaque"
+   },
+   {
+    "x": 0.3791,
+    "y": 0.584,
+    "w": 0.4661,
+    "h": 0.0521,
+    "texto": "Cobrar a devolução com um toque"
+   }
+  ]
+ },
+ {
+  "id": "equipe-financeiro",
+  "lado": "equipe",
+  "titulo": "Financeiro: recebido x em aberto",
+  "legenda_de_beneficio": "Veja quanto já entrou, quanto está em aberto e quais clientes devem, em um painel só.",
+  "rotulo": "Tela real do portal, dados de demonstração",
+  "desktop": "assets/portal/extras/equipe-financeiro-desktop.webp",
+  "desktop_px": [
+   1440,
+   900
+  ],
+  "mobile": "assets/portal/extras/equipe-financeiro-mobile.webp",
+  "mobile_px": [
+   780,
+   1688
+  ],
+  "destaques": [
+   {
+    "x": 0.1146,
+    "y": 0.3572,
+    "w": 0.1135,
+    "h": 0.0193,
+    "texto": "Recebido x em aberto"
+   }
+  ],
+  "destaques_mobile": [
+   {
+    "x": 0.041,
+    "y": 0.1557,
+    "w": 0.399,
+    "h": 0.0215,
+    "texto": "Recebido x em aberto"
+   }
+  ]
+ },
+ {
+  "id": "equipe-hub",
+  "lado": "equipe",
+  "titulo": "Hub do escritório com a equipe nos setores",
+  "legenda_de_beneficio": "A equipe aparece como personagens em cada setor, com quem está trabalhando agora, hora e clima. (Faixa de alerta do ambiente local ocultada nesta imagem.)",
+  "rotulo": "Tela real do portal, dados de demonstração",
+  "desktop": "assets/portal/extras/equipe-hub-desktop.webp",
+  "desktop_px": [
+   1440,
+   900
+  ],
+  "mobile": "assets/portal/extras/equipe-hub-mobile.webp",
+  "mobile_px": [
+   780,
+   1688
+  ],
+  "destaques": [
+   {
+    "x": 0.2799,
+    "y": 0.3019,
+    "w": 0.5472,
+    "h": 0.6981,
+    "texto": "Escritório com a equipe nos setores"
+   }
+  ],
+  "destaques_mobile": [
+   {
+    "x": 0.0436,
+    "y": 0.3295,
+    "w": 0.9128,
+    "h": 0.6705,
+    "texto": "Escritório com a equipe nos setores"
+   }
+  ]
+ }
+]
