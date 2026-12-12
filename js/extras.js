@@ -74,13 +74,13 @@ function watchVisible(node,cb){
 
 /* ---------- carrossel ---------- */
 var PHOTOS=[
- ['assets/sala1-01-1600.avif','Sala 01 com letreiro neon Mentors, cortina preta, parede amarela com quadros e mesa de som','Sala 01 · visão geral'],
- ['assets/estudio/sala1-02-960.avif','Sala 01 vista do fundo: cadeiras de entrevista, softbox no teto e mesa de apoio','Sala 01 · cenário de entrevista'],
- ['assets/estudio/sala1-03-960.avif','Detalhe do letreiro neon amarelo Mentors e microfone em haste','Sala 01 · neon e microfone'],
- ['assets/estudio/sala1-04-960.avif','Poltrona de couro, mesa lateral de madeira e microfone na Sala 01','Sala 01 · poltronas'],
- ['assets/sala2-02-960.avif','Sala 02 com sofá claro, poltrona e microfone em haste diante de cortina vinho','Sala 02 · sofá e microfone'],
- ['assets/estudio/sala2-01-960.avif','Sala 02 com estante de livros, poltrona, sofá e cortina azul','Sala 02 · estante e sofá'],
- ['assets/estudio/sala2-04-960.avif','Sala 02: poltronas claras, estante e painel quadriculado','Sala 02 · poltronas']
+ ['assets/sala1-01-1600.avif','Estúdio com letreiro neon Mentors, cortina preta, parede amarela com quadros e mesa de som','Estúdio · visão geral'],
+ ['assets/estudio/sala1-02-960.avif','Estúdio visto do fundo: cadeiras de entrevista, softbox no teto e mesa de apoio','Estúdio · cenário de entrevista'],
+ ['assets/estudio/sala1-03-960.avif','Detalhe do letreiro neon amarelo Mentors e microfone em haste','Estúdio · neon e microfone'],
+ ['assets/estudio/sala1-04-960.avif','Poltrona de couro, mesa lateral de madeira e microfone no estúdio','Estúdio · poltronas'],
+ ['assets/sala2-02-960.avif','Estúdio com sofá claro, poltrona e microfone em haste diante de cortina vinho','Estúdio · sofá e microfone'],
+ ['assets/estudio/sala2-01-960.avif','Estúdio com estante de livros, poltrona, sofá e cortina azul','Estúdio · estante e sofá'],
+ ['assets/estudio/sala2-04-960.avif','Estúdio: poltronas claras, estante e painel quadriculado','Estúdio · poltronas claras']
 ];
 function carousel(root){
   if(!root)return;var n=PHOTOS.length,i=0,timer=null,playing=!reduce,hover=false,vis=true,dragging=false;

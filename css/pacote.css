@@ -1487,7 +1487,7 @@ p.mute,.pm-lead,.pv-lead{margin-bottom:16px!important}
 .pvm-card .acts{display:grid!important;grid-template-columns:1fr 1fr;gap:8px!important}
 .pvm-card .acts .btn:first-child{grid-column:1/3}
 .pod-copy{gap:8px}.pod-copy picture{display:none}
-.hero-logo{max-height:96px}
+.hero-logo{height:120px!important;max-height:none}
 
 .ftr{padding-top:32px!important;padding-bottom:110px!important}
 .ftr-hist{gap:12px!important;padding:14px!important}
@@ -1595,3 +1595,104 @@ p.mute,.pm-lead,.pv-lead{margin-bottom:16px!important}
 #pagePod .pod-bg canvas{opacity:.05}
 #pagePod .pod-id .pod-logo{width:auto;height:64px;max-width:none}
 @media(min-width:861px){#pagePod .pod-id .pod-logo{height:90px}}
+
+/* ===== faixas animadas: um sentido, loop exato (ver MOBILE-MUDANCAS.md secao 10) ===== */
+.dv-film .dv-t{gap:0;padding:0}
+.dv-film .mono{margin-right:10px}
+.dv-mq .dv-t,.dv-film .dv-t{animation:dvGoL 40s linear infinite}
+.dv-film .dv-t{animation-duration:48s}
+.dv[data-dir=r] .dv-t{animation-name:dvGoR}
+@keyframes dvGoL{from{transform:translate3d(0,0,0)}to{transform:translate3d(calc(var(--cw,50%)*-1),0,0)}}
+@keyframes dvGoR{from{transform:translate3d(calc(var(--cw,50%)*-1),0,0)}to{transform:translate3d(0,0,0)}}
+/* listras: largura total, SEM bloco de texto; periodo horizontal exato = 40px*sqrt(2) = 56.5685px */
+.dv-slate{background:repeating-linear-gradient(-45deg,#FFD200 0 20px,#111 20px 40px);background-size:56.5685px 56.5685px;border-block:3px solid #FFD200;animation:dvStripe 2.4s linear infinite}
+.dv-slate[data-dir=r]{animation-direction:reverse}
+.dv-slate .dv-st,.dv-slate p{display:none!important}
+@keyframes dvStripe{from{background-position:0 0}to{background-position:56.5685px 0}}
+.dv.off,.dv.off .dv-t{animation-play-state:paused!important}
+.dv-wave[data-dir=r] .dv-t{animation-direction:reverse}
+@media(prefers-reduced-motion:reduce){.dv .dv-t,.dv-slate{animation:none!important}}
+.dv-mq.rev .dv-t,.dv-mq .dv-t{animation-direction:normal}
+
+/* ===== troca de aba/filtro: UMA transicao ===== (causa: ao remover .gin no animationend, a regra base .sw-card/.qc-card{animation:cardIn} voltava e animava de novo = 2o piscar) */
+.sw-card:not(.gin),.qc-card:not(.gin){animation:none}
+
+/* ===== Cases por cliente ===== */
+.cl-case{display:flex;flex-direction:column;text-align:left;cursor:default}
+.cl-case .cimg{display:block;aspect-ratio:8/5;overflow:hidden;background:#1b1b19}
+.cl-case .cimg img{width:100%;height:100%;object-fit:cover;display:block}
+.cl-case .cimg.cl-logo,.cl-case .cimg.cl-avatar{background:#F1EEE4}
+.cl-case .cimg.cl-logo img{object-fit:contain;padding:12%;box-sizing:border-box}
+.cl-case .cimg.cl-avatar img{object-fit:contain;width:auto;height:100%;margin:0 auto}
+.cl-case .cimg.cl-sem{display:grid;place-items:center;font:400 40px var(--display);color:var(--yellow)}
+.cl-case .cl-faz{display:block;margin:6px 0 0;font-size:14px;line-height:1.35;color:var(--mute)}
+.cl-case .cl-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:12px;align-items:center}
+.cl-case .cl-ig{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 4px;font:500 12px var(--mono);color:inherit;text-decoration:underline;text-underline-offset:3px}
+#caseCount{margin:12px 0 18px}
+.ccard.cl-case:hover{transform:none;box-shadow:none}
+
+/* topos limpos: mira e microfone decorativos saem da area de leitura em telas estreitas; preco do Podcast sem exagero */
+@media(max-width:1100px){.deco.d-mira,.pod-bg .d-mic{display:none!important}}
+.price{font-size:clamp(20px,2.2vw,30px)!important;line-height:1.15!important}
+.page>section:first-of-type .deco.d-mira,.hero .deco.d-mira{display:none!important}
+.lnk-tel{display:inline-flex;align-items:center;min-height:44px}
+
+/* ===== paisagem baixa (altura < 500): barra <= 48px, hero pela viewport, h1 visivel sem rolar ===== */
+@media (orientation:landscape) and (max-height:500px){
+ .hdr{height:48px!important;min-height:0!important}
+ .hdr .logo img{height:30px!important}
+ .hdr .btn.top,.hdr .cli-top,.burger{min-height:44px;max-height:48px}
+ .hero{min-height:0!important;height:auto!important;padding-top:56px!important;padding-bottom:16px!important}
+ .hero-logo{display:none!important}
+ .hero h1,.page h1{font-size:clamp(24px,5.2vh,30px)!important;line-height:1.1!important}
+ .hero .hero-sub,.hero p{font-size:14px!important}
+ .band{padding-top:28px!important;padding-bottom:28px!important}
+ .deco,.bignum,.d-tc{display:none!important}
+ .nav{top:48px!important}
+ .stick{display:none!important}
+}
+
+/* ===== compactacao extra (Home <= 14.000 px em 390; paginas internas) ===== */
+@media(max-width:860px){
+.pvm-card ul.dist,.pvm-card .nota{display:none}
+.fin-bordao img{width:min(100%,200px)!important}
+.pv-phone{width:196px!important}
+p.mute,.band p{line-height:1.45}
+.band{padding-top:32px!important;padding-bottom:32px!important}
+.hero-main{gap:14px}
+.stats4>*{padding:10px 12px!important}
+.pod-copy .price{margin:8px 0!important}
+}
+@media(max-width:860px){
+.ftr-logo img{height:56px!important;width:auto!important}
+.ftr-hist{display:grid!important;grid-template-columns:96px 1fr!important;gap:10px 14px!important;align-items:center}
+.ftr-hist .fh-seal{grid-column:1;flex-direction:column;gap:2px;padding:0}
+.ftr-hist .fh-tx{grid-column:2}
+.ftr-hist .fh-yt{grid-column:1/3}
+.fh-seal b,.fh-seal b span{font-size:44px!important}
+.fh-seal>span{font-size:11px!important;line-height:1.2}
+.ftr .legal{font-size:12px;line-height:1.4}
+.ftr .cols h4{margin-bottom:4px}
+.ftr .cols ul{gap:0}
+.ftr .cols a{min-height:44px}
+}
+@media(max-width:860px){
+.ftr .cols{display:block!important;column-count:2;column-gap:14px}
+.ftr .cols>div{break-inside:avoid;margin-bottom:12px}
+.ftr-hist{grid-template-columns:1fr!important}
+.ftr-hist .fh-seal{flex-direction:row!important;align-items:center;gap:10px}
+.ftr-hist .fh-seal>span{font-size:13px!important}
+.ftr-hist .fh-tx,.ftr-hist .fh-yt,.ftr-hist .fh-seal{grid-column:1!important}
+}
+@media(max-width:860px){
+.band h2,.band h2.rv{margin-bottom:8px!important}
+.band p.mute{margin-top:0!important;margin-bottom:14px!important}
+.band .cta-row,.band p.cta-row,.band .wrap>p[style*="margin-top"]{margin-top:14px!important}
+.band .wrap>p[style*="margin-top:3"],.band .wrap>p[style*="margin-top:2"]{margin-top:14px!important}
+.band .label{margin-bottom:6px!important}
+.stats4{gap:8px!important}
+}
+@media(max-width:860px){#swGrid:not(.open)>*:nth-child(n+9){display:none}.vermais{width:100%;margin-top:14px}}
+@media(min-width:861px){.vermais{display:none}}
+.hero-logo{height:96px!important}
+@media(max-width:860px){#allCases .cl-case h3.ct,#homeCases .cl-case h3.ct{font-size:17px!important;line-height:1.2;margin:2px 0 0}}

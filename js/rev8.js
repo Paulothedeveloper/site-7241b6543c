@@ -100,7 +100,7 @@ function mount(){
 function pagina(){
   var pg=$('.page[data-page="clientes"]');if(!pg)return;
   var list=$('#clGrid',pg),inp=$('#clBusca',pg),more=$('#clMais',pg),stat=$('#clStatus',pg),chips=$('#clChips',pg),vazio=$('#clVazio',pg);
-  var cat='todos',q='',shown=0,STEP=24,cur=[];
+  var cat='todos',q='',shown=0,STEP=(window.innerWidth<=860?10:24),cur=[];
   function sem(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
   function counts(){return CATS.map(function(c){return c[0]==='todos'?ITEMS.length:ITEMS.filter(function(o){return o.cat===c[0]}).length})}
   var cn=counts();
