@@ -123,12 +123,17 @@ function build(host,shell){
     var side=p.id==='centro'?'left':'right';
     labels+='<span class="pvm-lb '+side+'" style="left:'+(p.x/W*100).toFixed(2)+'%;top:'+(p.y/H*100).toFixed(2)+'%;--i:'+i+'"><span class="full">'+esc(p.nome)+'</span><span class="short">'+esc(p.id==='aeroporto'?'Aeroporto':p.id==='centro'?'Centro':p.nome)+'</span> <em>'+fmtKm(p.km).replace(' km','&nbsp;km')+'</em></span>';
   });
+  var R=(!shell&&D.rota)?D.rota:null,BRSVG='',BRHTML='';
+  if(R){
+    BRSVG='<g class="m-br"><path class="m-br-base" d="'+R.d+'"/><path class="m-br-glow" pathLength="1" d="'+R.d+'"/><path class="m-br-draw" pathLength="1" d="'+R.d+'"/><path class="m-br-comet" pathLength="1" d="'+R.d+'"/><circle class="m-br-car" r="5.5" cx="'+R.x0+'" cy="'+R.y0+'"/></g>';
+    BRHTML='<span class="pvm-br" style="left:'+(R.x0/W*100).toFixed(2)+'%;top:'+(R.y0/H*100).toFixed(2)+'%"><b>BR</b><i>364</i></span><span class="pvm-km mono" role="status" aria-live="off"><b data-km>'+fmtKm((R.len_m/1000).toFixed(1))+'</b></span>';
+  }
   var svgBg='<svg class="pvm-svg" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path class="m-water" d="'+D.water+'"/><path class="m-minor" d="'+D.minor+'"/><path class="m-bank" d="'+D.bank+'"/></svg>';
-  var svgMid='<svg class="pvm-svg" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapa estilizado de Porto Velho, Rondônia, com o Rio Madeira em amarelo e o estúdio na Rua da Beira"><title>Mapa estilizado de Porto Velho, Rondônia</title><path class="m-major" d="'+D.major+'"/><path class="m-trunk" d="'+D.trunk+'"/><path class="m-beira" d="'+D.beira+'"/><path class="m-glow" d="'+D.river+'"/><path class="m-river" pathLength="1" d="'+D.river+'"/><path class="m-flow" d="'+D.river+'"/>'+routes+'</svg>';
+  var svgMid='<svg class="pvm-svg" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapa estilizado de Porto Velho, Rondônia, com o Rio Madeira em amarelo e o estúdio na Rua da Beira"><title>Mapa estilizado de Porto Velho, Rondônia</title><path class="m-major" d="'+D.major+'"/><path class="m-trunk" d="'+D.trunk+'"/><path class="m-beira" d="'+D.beira+'"/><path class="m-glow" d="'+D.river+'"/><path class="m-river" pathLength="1" d="'+D.river+'"/><path class="m-flow" d="'+D.river+'"/>'+routes+BRSVG+'</svg>';
   var pin='<div class="pvm-pin" style="left:'+(st.x/W*100).toFixed(2)+'%;top:'+(st.y/H*100).toFixed(2)+'%" aria-hidden="true"><i class="pn-ring" style="--i:0"></i><i class="pn-ring" style="--i:1"></i><i class="pn-ring" style="--i:2"></i><i class="pn-sh"></i><i class="pn-body"></i></div>';
   var list=D.pois.map(function(p){return '<li><span>'+esc(p.nome)+'</span><b>'+fmtKm(p.km)+'</b></li>'}).join('');
   host.innerHTML='<div class="pvm-grid"><figure class="pvm" data-pvm><div class="pvm-stage">'
-   +'<div class="pvm-l pvm-l0">'+svgBg+'</div><div class="pvm-l pvm-l1">'+svgMid+'<div class="pvm-ov">'+labels+'<span class="pvm-rio" aria-hidden="true">Rio Madeira</span>'+pin+'</div></div>'
+   +'<div class="pvm-l pvm-l0">'+svgBg+'</div><div class="pvm-l pvm-l1">'+svgMid+'<div class="pvm-ov">'+labels+BRHTML+'<span class="pvm-rio" aria-hidden="true">Rio Madeira</span>'+pin+'</div></div>'
    +'<div class="pvm-vig"></div><div class="pvm-grain"></div></div>'
    +'<figcaption class="pvm-cap"><i class="pinm pulse" aria-hidden="true"></i><span>Porto Velho, Rondônia, <b>há 7 anos gravando aqui</b></span></figcaption>'
    +'<p class="pvm-credit"><span>Mapa estilizado, sem escala.</span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">Dados do OpenStreetMap (ODbL)</a></p></figure>'
@@ -149,6 +154,7 @@ function build(host,shell){
     if(best){var a=rv.getPointAtLength(Math.max(0,best.t-14)),b=rv.getPointAtLength(Math.min(len,best.t+14));var ang=Math.atan2(b.y-a.y,b.x-a.x)*180/Math.PI;if(ang>90)ang-=180;if(ang<-90)ang+=180;
       rio.style.left=(best.x/W*100).toFixed(2)+'%';rio.style.top=(best.y/H*100).toFixed(2)+'%';rio.style.setProperty('--rot',ang.toFixed(1)+'deg')}else rio.style.display='none';
   }catch(err){rio.style.display='none'}
+  if(R)routeAnim(fig,R);
   if(reduce){fig.classList.add('static')}
   else if('IntersectionObserver' in window){
     new IntersectionObserver(function(es){es.forEach(function(en){
@@ -157,6 +163,42 @@ function build(host,shell){
     })},{threshold:[0,.3]}).observe(fig);
   }else fig.classList.add('go');
   pvmList.push(fig);
+}
+
+/* rota da BR-364 ate o estudio: um unico percurso (vias reais do OSM), carro + cometa, contagem de km, chegada com pin. 7 s, pausa 2 s, repete; so anima visivel; reduced-motion = rota completa estatica */
+function routeAnim(fig,R){
+  var draw=$('.m-br-draw',fig),comet=$('.m-br-comet',fig),glow=$('.m-br-glow',fig),car=$('.m-br-car',fig),chip=$('[data-km]',fig),pin=$('.pvm-pin',fig);
+  var total=draw.getTotalLength(),km=R.len_m/1000,DUR=7000,HOLD=2000,t0=0,raf=0,state='idle',arrivedOnce=false;
+  fig.classList.add('rt');fig._route={total:total,km:km};
+  function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+  function show(p){
+    var q=ease(p),pt=draw.getPointAtLength(q*total);
+    draw.style.strokeDashoffset=String(1-q);glow.style.strokeDashoffset=String(1-q);
+    var c=.07;comet.style.strokeDasharray=c+' 2';comet.style.strokeDashoffset=String(-(Math.max(0,q-c)));comet.style.opacity=q<=0?0:1;
+    car.setAttribute('cx',pt.x.toFixed(1));car.setAttribute('cy',pt.y.toFixed(1));car.style.opacity=q<=0?0:1;
+    var left=Math.max(0,km*(1-q));
+    chip.textContent=q>=.999?'Chegou: Estúdio Mentors':'faltam '+left.toFixed(1).replace('.',',')+' km';
+    fig._rp=q;
+  }
+  function arrive(){
+    pin.classList.add('arrived');arrivedOnce=true;fig.classList.remove('pulse');void fig.offsetWidth;fig.classList.add('pulse');
+  }
+  function frame(now){
+    raf=0;if(fig._vis===false||document.hidden){state='idle';return}
+    if(!t0)t0=now;var e=now-t0;
+    if(e<DUR){state='run';show(e/DUR)}
+    else if(e<DUR+HOLD){if(state!=='hold'){state='hold';show(1);arrive()}}
+    else{t0=now;state='run';show(0)}
+    raf=requestAnimationFrame(frame);
+  }
+  function start(){if(raf)return;t0=0;state='idle';show(0);raf=requestAnimationFrame(frame)}
+  function stop(){if(raf){cancelAnimationFrame(raf);raf=0}state='idle'}
+  fig._routeStart=start;
+  if(reduce){show(1);draw.style.strokeDashoffset='0';comet.style.opacity=0;pin.classList.add('arrived');return}
+  show(0);
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting&&en.intersectionRatio>=.3)start();else if(!en.isIntersecting)stop()})},{threshold:[0,.3]}).observe(fig);
+  else start();
+  document.addEventListener('visibilitychange',function(){if(document.hidden)stop();else if(fig._vis)start()});
 }
 var pvmList=[],tick=0;
 function par(fig){
