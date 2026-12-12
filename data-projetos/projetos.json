@@ -1,0 +1,713 @@
+[
+ {
+  "slug": "vorath",
+  "nome": "Vorath RPG",
+  "tipo": "app mobile",
+  "resumo": "RPG de mesa solo em que um Mestre conduzido por IA narra, improvisa e reage a cada escolha. Em 5 idiomas, com tema claro e escuro.",
+  "stack": [
+   "Flutter",
+   "Dart",
+   "Firebase",
+   "IA em nuvem"
+  ],
+  "status": "terminado",
+  "evidencia": "Publicado na Google Play (README do repo) e release v0.48.0 no GitHub",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/vorath/01.webp",
+    "thumb": "assets/projetos/vorath/01-thumb.webp",
+    "legenda": "O Mestre narrando a cena",
+    "origem": "Vorath-showcase/assets/screenshots/04.png"
+   },
+   {
+    "arquivo": "assets/projetos/vorath/02.webp",
+    "thumb": "assets/projetos/vorath/02-thumb.webp",
+    "legenda": "Aventura em andamento",
+    "origem": "Vorath-showcase/assets/screenshots/01.png"
+   },
+   {
+    "arquivo": "assets/projetos/vorath/03.webp",
+    "thumb": "assets/projetos/vorath/03-thumb.webp",
+    "legenda": "Escolha de classe",
+    "origem": "Vorath-showcase/assets/shot-classe.png"
+   },
+   {
+    "arquivo": "assets/projetos/vorath/04.webp",
+    "thumb": "assets/projetos/vorath/04-thumb.webp",
+    "legenda": "Tela inicial",
+    "origem": "Vorath-showcase/assets/screenshots/05.png"
+   }
+  ],
+  "link": "https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg",
+  "autorizacao": "proprio",
+  "repo_privado": false,
+  "ordem": 1,
+  "sem_print_publico": false
+ },
+ {
+  "slug": "mirage",
+  "nome": "Mirage",
+  "tipo": "app mobile",
+  "resumo": "Publica um video em varias redes (Instagram, TikTok, YouTube Shorts, X, Reddit) com um toque, sem login e sem servidor: os dados ficam no aparelho.",
+  "stack": [
+   "Android",
+   "Kotlin"
+  ],
+  "status": "terminado",
+  "evidencia": "Google Play (README) e release v3.12 no GitHub",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/mirage/01.webp",
+    "thumb": "assets/projetos/mirage/01-thumb.webp",
+    "legenda": "Tela principal: midia, texto e destinos",
+    "origem": "mirage-app/assets/screen-main.jpg"
+   },
+   {
+    "arquivo": "assets/projetos/mirage/02.webp",
+    "thumb": "assets/projetos/mirage/02-thumb.webp",
+    "legenda": "Plano Mirage Pro",
+    "origem": "mirage-app/assets/screen-share.jpg"
+   },
+   {
+    "arquivo": "assets/projetos/mirage/03.webp",
+    "thumb": "assets/projetos/mirage/03-thumb.webp",
+    "legenda": "Tutorial de boas-vindas",
+    "origem": "mirage-app/assets/screen-tutorial.jpg"
+   },
+   {
+    "arquivo": "assets/projetos/mirage/04.webp",
+    "thumb": "assets/projetos/mirage/04-thumb.webp",
+    "legenda": "Configuracoes",
+    "origem": "mirage-app/assets/screen-select.jpg"
+   }
+  ],
+  "link": "https://paulocodex.com/p/mirage",
+  "autorizacao": "proprio",
+  "repo_privado": false,
+  "ordem": 2,
+  "sem_print_publico": false
+ },
+ {
+  "slug": "ellae",
+  "nome": "Ellae",
+  "tipo": "app mobile",
+  "resumo": "Rede social so para mulheres verificadas, para conhecer gente perto e organizar encontros presenciais com seguranca, com eventos, comunidade e SOS.",
+  "stack": [
+   "Flutter",
+   "Dart",
+   "Firebase",
+   "iOS",
+   "Android"
+  ],
+  "status": "terminado",
+  "evidencia": "Site no ar (ellae.app) e release v1.9.43 no GitHub",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/ellae/01.webp",
+    "thumb": "assets/projetos/ellae/01-thumb.webp",
+    "legenda": "Arte da ficha da loja (ilustracao de divulgacao, nao e tela do app)",
+    "origem": "ellae-app/assets/print-1.jpg"
+   },
+   {
+    "arquivo": "assets/projetos/ellae/02.webp",
+    "thumb": "assets/projetos/ellae/02-thumb.webp",
+    "legenda": "Arte da ficha da loja: perfis verificados",
+    "origem": "ellae-app/assets/print-4.jpg"
+   }
+  ],
+  "link": "https://ellae.app",
+  "autorizacao": "proprio",
+  "repo_privado": true,
+  "ordem": 3,
+  "sem_print_publico": false
+ },
+ {
+  "slug": "torque",
+  "nome": "Torque",
+  "tipo": "software/portal",
+  "resumo": "Plataforma da oficina mecanica brasileira: calculadora de custo homem/hora, suite de gestao e consulta de servicos com preco medio, no navegador e no celular.",
+  "stack": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "PWA"
+  ],
+  "status": "terminado",
+  "evidencia": "Em producao em torqueoficina.com.br (README: status producao)",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/torque/01.webp",
+    "thumb": "assets/projetos/torque/01-thumb.webp",
+    "legenda": "Calculadora de custo homem/hora",
+    "origem": "torque-app/assets/app-calculadoras.png"
+   },
+   {
+    "arquivo": "assets/projetos/torque/02.webp",
+    "thumb": "assets/projetos/torque/02-thumb.webp",
+    "legenda": "Inicio do app",
+    "origem": "torque-app/assets/app-inicio.png"
+   },
+   {
+    "arquivo": "assets/projetos/torque/03.webp",
+    "thumb": "assets/projetos/torque/03-thumb.webp",
+    "legenda": "Landing page (tema claro)",
+    "origem": "torque-app/assets/landing-light.png"
+   },
+   {
+    "arquivo": "assets/projetos/torque/04.webp",
+    "thumb": "assets/projetos/torque/04-thumb.webp",
+    "legenda": "Planos",
+    "origem": "torque-app/assets/landing-planos.png"
+   }
+  ],
+  "link": "https://torqueoficina.com.br",
+  "autorizacao": "proprio",
+  "repo_privado": true,
+  "ordem": 4,
+  "sem_print_publico": false
+ },
+ {
+  "slug": "beybox",
+  "nome": "BeyBox",
+  "tipo": "site",
+  "resumo": "Marketplace e comunidade de Beyblade colecionavel: pagamento protegido, catalogo por geracao, vendedor verificado e avaliador de colecao.",
+  "stack": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "status": "terminado",
+  "evidencia": "No ar em beybox.com.br (README do repo)",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/beybox/01.webp",
+    "thumb": "assets/projetos/beybox/01-thumb.webp",
+    "legenda": "Home",
+    "origem": "BeyBox/docs/apresentacao/assets/screen-home.png"
+   },
+   {
+    "arquivo": "assets/projetos/beybox/02.webp",
+    "thumb": "assets/projetos/beybox/02-thumb.webp",
+    "legenda": "Ofertas a venda",
+    "origem": "BeyBox/docs/apresentacao/assets/screen-ofertas.png"
+   },
+   {
+    "arquivo": "assets/projetos/beybox/03.webp",
+    "thumb": "assets/projetos/beybox/03-thumb.webp",
+    "legenda": "Como funciona (escrow)",
+    "origem": "BeyBox/docs/apresentacao/assets/screen-como-funciona.png"
+   },
+   {
+    "arquivo": "assets/projetos/beybox/04.webp",
+    "thumb": "assets/projetos/beybox/04-thumb.webp",
+    "legenda": "Avaliador de colecao",
+    "origem": "BeyBox/docs/apresentacao/assets/screen-avaliador.png"
+   }
+  ],
+  "link": "https://beybox.com.br",
+  "autorizacao": "proprio",
+  "repo_privado": true,
+  "ordem": 5,
+  "sem_print_publico": false
+ },
+ {
+  "slug": "blade",
+  "nome": "BLADE",
+  "tipo": "ferramenta",
+  "resumo": "Cor de cinema e edicao dentro do DaVinci Resolve, com IA: motor de cor, looks e plugin de legendas (cortar, transcrever, estilizar). Compra unica, offline, em portugues.",
+  "stack": [
+   "DaVinci Resolve",
+   "DCTL",
+   "TypeScript",
+   "Python"
+  ],
+  "status": "terminado",
+  "evidencia": "Releases blade-v1.3 e blade-app v0.7.56; README: a venda",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/blade/01.webp",
+    "thumb": "assets/projetos/blade/01-thumb.webp",
+    "legenda": "BLADE Color: antes e depois e biblioteca de looks (imagem de demonstracao do README)",
+    "origem": "blade/assets/blade-color-app.png"
+   },
+   {
+    "arquivo": "assets/projetos/blade/02.webp",
+    "thumb": "assets/projetos/blade/02-thumb.webp",
+    "legenda": "BLADE Color Pro: deteccao de camera e looks",
+    "origem": "blade/assets/blade-color-pro.png"
+   },
+   {
+    "arquivo": "assets/projetos/blade/03.webp",
+    "thumb": "assets/projetos/blade/03-thumb.webp",
+    "legenda": "BLADE Subs: estilos de legenda",
+    "origem": "blade/assets/blade-subs-estilizar.png"
+   },
+   {
+    "arquivo": "assets/projetos/blade/04.webp",
+    "thumb": "assets/projetos/blade/04-thumb.webp",
+    "legenda": "BLADE Subs: cortes automaticos",
+    "origem": "blade/assets/blade-subs-cortar.png"
+   }
+  ],
+  "link": "https://paulocodex.com/p/blade",
+  "autorizacao": "proprio",
+  "repo_privado": false,
+  "ordem": 6,
+  "sem_print_publico": false
+ },
+ {
+  "slug": "prisma",
+  "nome": "PRISMA",
+  "tipo": "software e app",
+  "resumo": "PRISMA em duas versões: no PC, a biblioteca inteligente de mídia para quem edita vídeo (indexa as pastas sem mexer nos originais, recomenda o CST do DaVinci Resolve, gera proxies e conserta clipes, offline e com IA local); no celular, o app Prisma Baixador para Android, que salva vídeo e áudio direto na galeria a partir de um link.",
+  "stack": [
+   "React",
+   "Rust",
+   "SQLite",
+   "Tauri 2",
+   "TypeScript",
+   "ffmpeg",
+   "Android",
+   "Kotlin",
+   "yt-dlp"
+  ],
+  "status": "em finalizacao",
+  "evidencia": "PC: versão 0.9.367 (tag v0.9.367, instalador Windows). App Android Prisma Baixador: release v1.4.0.",
+  "ano": 2026,
+  "link": null,
+  "autorizacao": "proprio",
+  "repo_privado": true,
+  "sem_print_publico": false,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/prisma/01.webp",
+    "thumb": "assets/projetos/prisma/01-thumb.webp",
+    "legenda": "Boas-vindas do PRISMA no Windows (v0.9.367)",
+    "origem": "janela do app instalado em Windows (prisma.exe) capturada com PrintWindow em 2026-12-11; recorte só do diálogo, sem miniaturas da biblioteca"
+   },
+   {
+    "arquivo": "assets/projetos/prisma-baixador/01.webp",
+    "thumb": "assets/projetos/prisma-baixador/01-thumb.webp",
+    "legenda": "Tela inicial: cole o link, escolha Vídeo ou Áudio e a qualidade (app Prisma Baixador)",
+    "origem": "APK PRISMA-Baixador-1.4.0-universal (release público GitHub Paulothedeveloper/prisma-baixador) instalado no emulador Android; captura adb screencap 2026-12-11"
+   }
+  ],
+  "ordem": 7,
+  "versoes": [
+   {
+    "plataforma": "PC (Windows)",
+    "nome": "PRISMA",
+    "status": "em finalizacao",
+    "evidencia": "Versao 0.9.367 (tag v0.9.367 no repo privado, instalador Windows publico); ainda abaixo de 1.0 e versao mobile sem publicacao em loja"
+   },
+   {
+    "plataforma": "App Android",
+    "nome": "Prisma Baixador",
+    "status": "terminado",
+    "evidencia": "Release v1.4.0 (APK) no GitHub",
+    "link": "https://github.com/Paulothedeveloper/prisma-baixador"
+   }
+  ]
+ },
+ {
+  "slug": "quartzo",
+  "nome": "Quartzo",
+  "tipo": "app desktop",
+  "resumo": "Segundo cerebro em Markdown, local-first e offline, feito para criadores: seus arquivos .md ficam no seu PC, com grafo, leitor de PDF e absorcao de PDFs em notas.",
+  "stack": [
+   "Tauri 2",
+   "Rust",
+   "Svelte 5",
+   "TypeScript"
+  ],
+  "status": "terminado",
+  "evidencia": "Releases v0.83.14 (quartzo-app) e v0.80.2; Windows e macOS",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/quartzo/01.webp",
+    "thumb": "assets/projetos/quartzo/01-thumb.webp",
+    "legenda": "Editor com cofre e propriedades",
+    "origem": "quartzo-app/preview.png"
+   },
+   {
+    "arquivo": "assets/projetos/quartzo/02.webp",
+    "thumb": "assets/projetos/quartzo/02-thumb.webp",
+    "legenda": "Leitor de PDF com busca e destaques",
+    "origem": "quartzo-app/assets/quartzo-pdf-reader.png"
+   },
+   {
+    "arquivo": "assets/projetos/quartzo/03.webp",
+    "thumb": "assets/projetos/quartzo/03-thumb.webp",
+    "legenda": "Absorver PDF como nota",
+    "origem": "quartzo-app/assets/quartzo-absorb.png"
+   }
+  ],
+  "link": "https://paulocodex.com/p/quartzo",
+  "autorizacao": "proprio",
+  "repo_privado": false,
+  "ordem": 8,
+  "sem_print_publico": false
+ },
+ {
+  "slug": "codex-ig",
+  "nome": "Codex IG",
+  "tipo": "app desktop",
+  "resumo": "Suite de crescimento e conteudo para Instagram que roda na sua propria sessao, 100% local, sem bot que loga por voce. Inclui estudio de legendas com nota.",
+  "stack": [
+   "Tauri",
+   "Rust",
+   "JavaScript"
+  ],
+  "status": "terminado",
+  "evidencia": "Release v0.6.43 publica no GitHub (status: gratis)",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/codex-ig/01.webp",
+    "thumb": "assets/projetos/codex-ig/01-thumb.webp",
+    "legenda": "Estudio: nota da legenda",
+    "origem": "codex-ig-desktop/docs/screen-estudio-nota.png"
+   },
+   {
+    "arquivo": "assets/projetos/codex-ig/02.webp",
+    "thumb": "assets/projetos/codex-ig/02-thumb.webp",
+    "legenda": "Baixar mídia de perfil público",
+    "origem": "codex-ig-desktop/docs/screen-baixar.png"
+   }
+  ],
+  "link": "https://github.com/Paulothedeveloper/codex-ig-desktop/releases/latest",
+  "autorizacao": "proprio",
+  "repo_privado": false,
+  "ordem": 9,
+  "sem_print_publico": false
+ },
+ {
+  "slug": "ludex",
+  "nome": "Ludex",
+  "tipo": "app desktop",
+  "resumo": "Launcher retro multi-emulador estilo console: sua biblioteca de jogos retro num lugar so, em tela cheia, com cards e controle nativo. Windows e Android.",
+  "stack": [
+   "Tauri",
+   "Rust",
+   "React"
+  ],
+  "status": "terminado",
+  "evidencia": "Release v1.2.12 (ludex-app) com downloads publicos",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/ludex/01.webp",
+    "thumb": "assets/projetos/ludex/01-thumb.webp",
+    "legenda": "Arte oficial do repositorio (nao e tela do app)",
+    "origem": "ludex/docs/social-preview.png"
+   }
+  ],
+  "link": "https://paulocodex.com/p/ludex",
+  "autorizacao": "proprio",
+  "repo_privado": false,
+  "ordem": 10,
+  "sem_print_publico": false
+ },
+ {
+  "slug": "freya",
+  "nome": "Freya",
+  "tipo": "app desktop",
+  "resumo": "Terminal manager multiagente para quem desenvolve com varios CLIs de IA ao mesmo tempo: workspace, fluxos, biblioteca de agentes, memoria do projeto e automacoes.",
+  "stack": [
+   "Tauri 2",
+   "Rust",
+   "React"
+  ],
+  "status": "terminado",
+  "evidencia": "Releases ate v1.6.30 no GitHub (privado)",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/freya/01.webp",
+    "thumb": "assets/projetos/freya/01-thumb.webp",
+    "legenda": "Assistente",
+    "origem": "freya-app/tests/e2e/visual-ref/assistente-1440x900-escuro.png"
+   },
+   {
+    "arquivo": "assets/projetos/freya/02.webp",
+    "thumb": "assets/projetos/freya/02-thumb.webp",
+    "legenda": "Biblioteca de agentes",
+    "origem": "freya-app/tests/e2e/visual-ref/biblioteca-1440x900-escuro.png"
+   },
+   {
+    "arquivo": "assets/projetos/freya/03.webp",
+    "thumb": "assets/projetos/freya/03-thumb.webp",
+    "legenda": "Fluxo de sub-agentes",
+    "origem": "freya-app/tests/e2e/visual-ref/fluxo-1440x900-escuro.png"
+   },
+   {
+    "arquivo": "assets/projetos/freya/04.webp",
+    "thumb": "assets/projetos/freya/04-thumb.webp",
+    "legenda": "Preferencias e temas",
+    "origem": "freya-app/tests/e2e/visual-ref/preferencias-1440x900-escuro.png"
+   }
+  ],
+  "link": null,
+  "autorizacao": "proprio",
+  "repo_privado": true,
+  "ordem": 11,
+  "sem_print_publico": false
+ },
+ {
+  "slug": "frameforge",
+  "nome": "FrameForge",
+  "tipo": "app desktop",
+  "resumo": "Otimizador 100% reversivel de Windows para criadores, streamers e gamers: mede o hardware, simula antes de aplicar e desfaz qualquer mudanca em 1 clique.",
+  "stack": [
+   "PowerShell",
+   "JavaScript",
+   "Windows"
+  ],
+  "status": "terminado",
+  "evidencia": "Tag v3.1.0, repositorio publico com instalacao e FAQ",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/frameforge/01.webp",
+    "thumb": "assets/projetos/frameforge/01-thumb.webp",
+    "legenda": "Perfil da maquina",
+    "origem": "FrameForge/docs/showcase/screen-inicio.png"
+   },
+   {
+    "arquivo": "assets/projetos/frameforge/02.webp",
+    "thumb": "assets/projetos/frameforge/02-thumb.webp",
+    "legenda": "Modulos e plano de ajustes",
+    "origem": "FrameForge/docs/showcase/screen-modulos.png"
+   },
+   {
+    "arquivo": "assets/projetos/frameforge/03.webp",
+    "thumb": "assets/projetos/frameforge/03-thumb.webp",
+    "legenda": "Rede e inicializacao",
+    "origem": "FrameForge/docs/showcase/screen-extras.png"
+   }
+  ],
+  "link": "https://github.com/Paulothedeveloper/FrameForge",
+  "autorizacao": "proprio",
+  "repo_privado": false,
+  "ordem": 12,
+  "sem_print_publico": false
+ },
+ {
+  "slug": "predatorforge",
+  "nome": "PredatorForge",
+  "tipo": "app desktop",
+  "resumo": "Centro de controle leve e open-source para notebooks Acer Predator no Windows 11: ventoinhas com histerese, iluminacao RGB 4 zonas, sensores e overlay de FPS.",
+  "stack": [
+   ".NET 8",
+   "WPF",
+   "C#"
+  ],
+  "status": "terminado",
+  "evidencia": "Tag v2.7.0, repositorio publico",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/predatorforge/01.webp",
+    "thumb": "assets/projetos/predatorforge/01-thumb.webp",
+    "legenda": "Painel com temperaturas",
+    "origem": "PredatorForge/docs/showcase/Dash.png"
+   },
+   {
+    "arquivo": "assets/projetos/predatorforge/02.webp",
+    "thumb": "assets/projetos/predatorforge/02-thumb.webp",
+    "legenda": "Curvas de ventoinha",
+    "origem": "PredatorForge/docs/showcase/Fans.png"
+   },
+   {
+    "arquivo": "assets/projetos/predatorforge/03.webp",
+    "thumb": "assets/projetos/predatorforge/03-thumb.webp",
+    "legenda": "Iluminacao RGB",
+    "origem": "PredatorForge/docs/showcase/Light.png"
+   },
+   {
+    "arquivo": "assets/projetos/predatorforge/04.webp",
+    "thumb": "assets/projetos/predatorforge/04-thumb.webp",
+    "legenda": "Sensores",
+    "origem": "PredatorForge/docs/showcase/Sensors.png"
+   }
+  ],
+  "link": "https://github.com/Paulothedeveloper/PredatorForge",
+  "autorizacao": "proprio",
+  "repo_privado": false,
+  "ordem": 13,
+  "sem_print_publico": false
+ },
+ {
+  "slug": "vazante",
+  "nome": "Vazante",
+  "tipo": "app desktop",
+  "resumo": "Utilitario Windows para ver e liberar espaco em disco: mapa de blocos por categoria, quarentena reversivel, limpeza e recuperacao. Em 5 idiomas.",
+  "stack": [
+   "C#",
+   ".NET 8",
+   "WPF"
+  ],
+  "status": "terminado",
+  "evidencia": "Release v3.4.0 publica",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/vazante/01.webp",
+    "thumb": "assets/projetos/vazante/01-thumb.webp",
+    "legenda": "Visao geral com mapa de blocos (dados de exemplo)",
+    "origem": "vazante/docs/screenshots/visao-geral.png"
+   },
+   {
+    "arquivo": "assets/projetos/vazante/02.webp",
+    "thumb": "assets/projetos/vazante/02-thumb.webp",
+    "legenda": "Limpeza com quarentena",
+    "origem": "vazante/docs/screenshots/limpeza.png"
+   },
+   {
+    "arquivo": "assets/projetos/vazante/03.webp",
+    "thumb": "assets/projetos/vazante/03-thumb.webp",
+    "legenda": "Recuperacao de arquivos",
+    "origem": "vazante/docs/screenshots/recuperacao.png"
+   }
+  ],
+  "link": "https://github.com/Paulothedeveloper/vazante",
+  "autorizacao": "proprio",
+  "repo_privado": false,
+  "ordem": 14,
+  "sem_print_publico": false
+ },
+ {
+  "slug": "clube-fidelidade-postos",
+  "nome": "App Clube Solimoes (fidelidade dos Postos Papagaio e Solimoes)",
+  "tipo": "app mobile",
+  "resumo": "App de fidelidade para rede de postos de combustivel: passe ao vivo, desconto no caixa, pontos, premios e painel de gestao. Em finalizacao.",
+  "stack": [
+   "React",
+   "Vite",
+   "Capacitor",
+   "Firebase",
+   "Android"
+  ],
+  "status": "em finalizacao",
+  "evidencia": "Release v1.0.0 (privada) no GitHub; builds 1.0.1 e 1.0.2 (APK) validados em aparelho real; sem publicacao em loja confirmada",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/clube-fidelidade-postos/01.webp",
+    "thumb": "assets/projetos/clube-fidelidade-postos/01-thumb.webp",
+    "legenda": "Início: preço do dia por posto e passe para o frentista",
+    "origem": "APP - POSTOS SOLIMOES/pesquisa/celular-real-1.0.2.png (screenshot em aparelho real, build 1.0.2)"
+   },
+   {
+    "arquivo": "assets/projetos/clube-fidelidade-postos/02.webp",
+    "thumb": "assets/projetos/clube-fidelidade-postos/02-thumb.webp",
+    "legenda": "Abertura e entrada no Clube",
+    "origem": "APP - POSTOS SOLIMOES/entrega/v101-telas.png, recorte da 1ª tela (build 1.0.1, emulador)"
+   },
+   {
+    "arquivo": "assets/projetos/clube-fidelidade-postos/03.webp",
+    "thumb": "assets/projetos/clube-fidelidade-postos/03-thumb.webp",
+    "legenda": "Prêmios: sequência de 7 dias e roleta",
+    "origem": "APP - POSTOS SOLIMOES/entrega/v101-telas.png, recorte da 4ª tela"
+   },
+   {
+    "arquivo": "assets/projetos/clube-fidelidade-postos/04.webp",
+    "thumb": "assets/projetos/clube-fidelidade-postos/04-thumb.webp",
+    "legenda": "Prêmio do dia e raspadinha",
+    "origem": "APP - POSTOS SOLIMOES/entrega/v101-telas.png, recorte da 5ª tela"
+   }
+  ],
+  "link": null,
+  "autorizacao": "dono_autorizou_2026-12-11",
+  "repo_privado": true,
+  "ordem": 15,
+  "sem_print_publico": false
+ },
+ {
+  "slug": "maxcam",
+  "nome": "MAXCAM",
+  "tipo": "app mobile",
+  "resumo": "Camera de cinema para Android com motor nativo Camera2 e controles manuais inspirados em cameras profissionais, otimizada para Galaxy S25 Ultra. Em finalizacao.",
+  "stack": [
+   "Flutter",
+   "Kotlin",
+   "Camera2",
+   "OpenGL ES"
+  ],
+  "status": "em finalizacao",
+  "evidencia": "Releases v2.7.1 no GitHub (privado), validacao em aparelho real registrada no vault; prints reais capturados em emulador Android (11/12/2026)",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/maxcam/01.webp",
+    "thumb": "assets/projetos/maxcam/01-thumb.webp",
+    "legenda": "Camera com controles manuais (lente, shutter, foco, ISO, balanço de branco)",
+    "origem": "APP - MAXCAM/IMAX build com.paulocodex.maxcam, captura adb screencap no emulador Android, 2026-12-11 (cena de câmera virtual do emulador)"
+   },
+   {
+    "arquivo": "assets/projetos/maxcam/02.webp",
+    "thumb": "assets/projetos/maxcam/02-thumb.webp",
+    "legenda": "Audio Studio: entrada, tom, filtro e preamp",
+    "origem": "mesma captura adb, aba Audio"
+   },
+   {
+    "arquivo": "assets/projetos/maxcam/03.webp",
+    "thumb": "assets/projetos/maxcam/03-thumb.webp",
+    "legenda": "Ajustes: licença PRO, idioma, cor do tema, marca d'água",
+    "origem": "mesma captura adb, aba Settings"
+   }
+  ],
+  "link": null,
+  "autorizacao": "proprio",
+  "repo_privado": true,
+  "ordem": 16,
+  "sem_print_publico": false
+ },
+ {
+  "slug": "site-clube-esportivo",
+  "nome": "Site do Esporte Clube Solimoes",
+  "tipo": "site",
+  "resumo": "Site oficial do Esporte Clube Solimoes (futebol 7 de Porto Velho) com painel para a diretoria e robos que trazem fotos, noticias e jogos oficiais. Roda na faixa gratuita do Google Cloud.",
+  "stack": [
+   "Firebase",
+   "Google Cloud",
+   "Python",
+   "JavaScript"
+  ],
+  "status": "terminado",
+  "evidencia": "Release v1.0.0 (07/12/2026) e site no ar em esporteclubesolimoes.com.br (README e captura de 11/12/2026)",
+  "ano": 2026,
+  "imagens": [
+   {
+    "arquivo": "assets/projetos/site-clube-esportivo/01.webp",
+    "thumb": "assets/projetos/site-clube-esportivo/01-thumb.webp",
+    "legenda": "Página inicial: último resultado e números do clube",
+    "origem": "captura Playwright/CDP de https://esporteclubesolimoes.com.br/ em 2026-12-11, 1440x900"
+   },
+   {
+    "arquivo": "assets/projetos/site-clube-esportivo/02.webp",
+    "thumb": "assets/projetos/site-clube-esportivo/02-thumb.webp",
+    "legenda": "Jogos: resultados, vitórias e aproveitamento",
+    "origem": "captura de https://esporteclubesolimoes.com.br/jogos/ em 2026-12-11"
+   },
+   {
+    "arquivo": "assets/projetos/site-clube-esportivo/03.webp",
+    "thumb": "assets/projetos/site-clube-esportivo/03-thumb.webp",
+    "legenda": "Notícias do clube e na imprensa",
+    "origem": "captura de https://esporteclubesolimoes.com.br/noticias/ em 2026-12-11"
+   }
+  ],
+  "link": "https://esporteclubesolimoes.com.br",
+  "autorizacao": "dono_autorizou_2026-12-11",
+  "repo_privado": true,
+  "ordem": 17,
+  "sem_print_publico": false
+ }
+]
