@@ -259,3 +259,13 @@ p.mute,.band p{line-height:1.45}
 @media(min-width:861px){.vermais{display:none}}
 .hero-logo{height:96px!important}
 @media(max-width:860px){#allCases .cl-case h3.ct,#homeCases .cl-case h3.ct{font-size:17px!important;line-height:1.2;margin:2px 0 0}}
+/* faixa de fotogramas do hero: o espaco entra na copia (gap:0 + margin), senao -50% erra 1px por ciclo */
+.reel-track{gap:0}
+.reel-track>*{margin-right:2px}
+/* marquee de clientes no celular: gap 10px (nao 20px) => deslocamento do ciclo = -50% - 5px */
+@keyframes qmGoM{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 5px))}}
+@media(max-width:860px){.qm-track{animation-name:qmGoM}}
+.page .note a{display:inline-flex;align-items:center;min-height:44px;padding:0 2px}
+.cl-case .cl-ig{max-width:100%;min-width:0}
+.cl-case .cl-ig span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+@media(max-width:860px){#allCases .cl-case h3.ct,#homeCases .cl-case h3.ct{font-size:clamp(13px,3.5vw,15px)!important;overflow-wrap:normal;hyphens:manual}}
