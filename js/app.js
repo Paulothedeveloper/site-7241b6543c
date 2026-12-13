@@ -126,7 +126,7 @@ function quote(){
     Object.keys(rules).forEach(function(id){var i=$('#'+id);var v=check(i,rules[id](i.value));if(!v){ok=false;first=first||i}});
     if(first)first.focus();
     $('#qOk').classList.toggle('on',ok);
-    if(ok&&window.__fluxo)$('#qOk').textContent='Recebido (exemplo). Fluxo escolhido: '+window.__fluxo+'. Nada foi enviado: este é um mock.';
+    if(ok&&window.__fluxo)$('#qOk').textContent='Recebido (exemplo). Fluxo escolhido: '+window.__fluxo+'. Nada foi enviado nesta prévia.';
   });
 }
 
@@ -154,7 +154,7 @@ function route(){
   var pg=pages.filter(function(p){return p.dataset.page===h})[0]||pages[0];
   pages.forEach(function(p){p.classList.toggle('on',p===pg)});
   links.forEach(function(a){var on=a.getAttribute('href')==='#/'+pg.dataset.page;if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
-  document.title=pg.dataset.title+' | Mentors Studio, Porto Velho (MOCK)';
+  document.title=pg.dataset.title+' | Mentors Studio, Porto Velho';
   window.scrollTo(0,0);
   setTimeout(function(){window.dispatchEvent(new Event('resize'))},30);
   $('#nav').classList.remove('on');$('#burger').setAttribute('aria-expanded','false');

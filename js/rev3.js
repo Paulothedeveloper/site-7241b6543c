@@ -4,7 +4,7 @@
 var M=window.MOCK,$=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
-/* ---------- 4 frentes (ecossistema do site atual) ---------- */
+/* ---------- 4 frentes (ecossistema do estúdio) ---------- */
 var FR=[
  ['Crescimento e comercial','Tráfego, Google Meu Negócio, CRM e automação.','Estratégia comercial e tráfego pago|Google Meu Negócio e Analytics|CRM e automação comercial sob medida'],
  ['IA e tecnologia','Atendimento no WhatsApp, sites e software sob medida.','Chatwoot, bots e agentes de IA no WhatsApp|Sites de alta conversão e landing pages|Apps e software sob medida para a sua empresa'],
@@ -62,7 +62,7 @@ if(ta){
   tgrid(ta,TEAM);
 }
 
-/* ---------- faixa do mock recolhível ---------- */
+/* ---------- faixa de prévia recolhível ---------- */
 var mb=$('#mockBar');
 if(mb){
   try{if(sessionStorage.getItem('mockbar')==='0')mb.classList.add('off')}catch(e){}

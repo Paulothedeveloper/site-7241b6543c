@@ -30,12 +30,6 @@
    "Contrato fixo (escopo não detalhado no portal)"
   ],
   "desde": null,
-  "desde_obs": "data de início não registrada no portal (cadastro importado em 15/10/2026)",
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "fonte": "Portal Mentors OS (studio_clients/studio_projects, SELECT somente leitura, 11/12/2026)",
-  "observacoes": "Só há o projeto 'Contrato Fixo'; canais e escopo não estão no portal. Capa do cadastro é só logo miniatura, descartada.",
-  "consentimento_cliente": "nao_registrado",
   "categoria": "empresa",
   "logo_status": "ok",
   "avatar": null,
@@ -43,12 +37,10 @@
    "handle": "@blackwhitestudium",
    "url": "https://www.instagram.com/blackwhitestudium/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. instagram.com/blackwhitestudium: bio \"BW Hair Precision- PVH\", Porto Velho-RO, Av. 7 de setembro, 1937, tel 3224-7808; mesmo endereço da ficha do Black White Studium (santoguia/cylex, Nossa Sra. das Graças). Bate nome, segmento e endereço.",
    "outros": []
   },
   "ordem": 1,
   "visivel": true,
-  "fonte_drive": "A/Black White; portal (logo)",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "logo",
@@ -56,7 +48,6 @@
    "thumb": "assets/clientes/black-white-studium/principal-1x1-thumb.webp",
    "retrato_4x5": "assets/clientes/black-white-studium/principal-4x5.webp",
    "proporcoes": "1x1 600x600; 4x5 600x750",
-   "origem": "logo BW Hair Precision (portal)",
    "descricao_verificada": "logo aberta e conferida"
   }
  },
@@ -90,20 +81,17 @@
    {
     "tipo": "youtube",
     "handle_ou_url_publica": "(canal público não identificado com certeza)",
-    "o_que_a_gente_faz": "Projeto 'YouTube' no portal (roteiro, edição, miniatura e publicação conforme o escopo do projeto)",
-    "status": "gestão provada pelo portal; identificador público a confirmar com o dono"
+    "o_que_a_gente_faz": "Projeto 'YouTube' no portal (roteiro, edição, miniatura e publicação conforme o escopo do projeto)"
    },
    {
     "tipo": "meta_business",
     "handle_ou_url_publica": "Facebook: facebook.com/phdconcursospublicos",
-    "o_que_a_gente_faz": "Projeto 'Tráfego' no portal (gestão de tráfego pago; plataforma de anúncio não registrada no portal)",
-    "status": "gestão provada pelo portal; identificador público a confirmar com o dono"
+    "o_que_a_gente_faz": "Projeto 'Tráfego' no portal (gestão de tráfego pago; plataforma de anúncio não registrada no portal)"
    },
    {
     "tipo": "instagram",
     "handle_ou_url_publica": "@phdconcursospublicos (identificado por busca pública)",
-    "o_que_a_gente_faz": "Projetos de conteúdo no portal (reels, post, carrossel, card, corte)",
-    "status": "gestão provada pelo portal; identificador público a confirmar com o dono"
+    "o_que_a_gente_faz": "Projetos de conteúdo no portal (reels, post, carrossel, card, corte)"
    }
   ],
   "servicos": [
@@ -114,12 +102,6 @@
    "Contrato fixo"
   ],
   "desde": null,
-  "desde_obs": "data de início não registrada no portal (cadastro importado em 15/10/2026)",
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "fonte": "Portal Mentors OS (studio_clients/studio_projects, SELECT somente leitura, 11/12/2026)",
-  "observacoes": "Projetos no portal: Tráfego, YouTube, Reels, Post, Carrossel, Card, Corte, Estratégia, Contrato Fixo, Avulso. Fotos do Drive (evento e aula).",
-  "consentimento_cliente": "nao_registrado",
   "categoria": "empresa",
   "logo_status": "ok",
   "avatar": null,
@@ -127,12 +109,10 @@
    "handle": "@phdconcursospublicos",
    "url": "https://www.instagram.com/phdconcursospublicos/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. phdconcursos.com.br (home e /contato) linka instagram.com/phdconcursospublicos; Facebook do mesmo nome citado pelo portal.",
    "outros": []
   },
   "ordem": 2,
   "visivel": true,
-  "fonte_drive": "A/PHD Concursos; B/PHD Concursos (só contrato/documentos, não baixado)",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "logo",
@@ -140,7 +120,6 @@
    "thumb": "assets/clientes/phd-concursos/principal-1x1-thumb.webp",
    "retrato_4x5": "assets/clientes/phd-concursos/principal-4x5.webp",
    "proporcoes": "1x1 600x600; 4x5 600x750",
-   "origem": "logo PHD Concursos (portal)",
    "descricao_verificada": "logo aberta e conferida"
   }
  },
@@ -176,23 +155,14 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@zampiautopecas",
    "url": "https://www.instagram.com/zampiautopecas/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\").",
    "outros": []
   },
   "ordem": 3,
   "visivel": true,
-  "fonte_drive": "A/Zampi Auto Peças; B/Zampi Auto Peças (só contrato, não baixado)",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "logo",
@@ -200,7 +170,6 @@
    "thumb": "assets/clientes/zampi-auto-pecas/principal-1x1-thumb.webp",
    "retrato_4x5": "assets/clientes/zampi-auto-pecas/principal-4x5.webp",
    "proporcoes": "1x1 600x600; 4x5 600x750",
-   "origem": "A/Zampi Auto Peças/Logo/Amarelo/01.png",
    "descricao_verificada": "logo aberta e conferida"
   }
  },
@@ -236,16 +205,10 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@autopostopapagaiosolimoes",
    "url": "https://www.instagram.com/autopostopapagaiosolimoes/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\").",
    "outros": [
     {
      "handle": "@shellcafeconveniencia_24h",
@@ -255,9 +218,6 @@
   },
   "ordem": 4,
   "visivel": true,
-  "fonte_drive": "A/Posto Papagaio; B/Posto Papagaio, B/Posto Papagaio Conveniência (só contratos, não baixados); logo: APP - POSTOS SOLIMOES/marca",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "logo",
@@ -265,7 +225,6 @@
    "thumb": "assets/clientes/posto-papagaio/principal-1x1-thumb.webp",
    "retrato_4x5": "assets/clientes/posto-papagaio/principal-4x5.webp",
    "proporcoes": "1x1 600x600; 4x5 600x750",
-   "origem": "APP - POSTOS SOLIMOES/marca/logo-papagaio-solimoes-original.jpg",
    "descricao_verificada": "logo aberta e conferida"
   }
  },
@@ -284,23 +243,14 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@autopostosolimoes",
    "url": "https://www.instagram.com/autopostosolimoes/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\").",
    "outros": []
   },
   "ordem": 5,
   "visivel": true,
-  "fonte_drive": "B/Posto Solimões (só contrato, não baixado); logo: APP - POSTOS SOLIMOES/marca",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "logo",
@@ -308,7 +258,6 @@
    "thumb": "assets/clientes/posto-solimoes/principal-1x1-thumb.webp",
    "retrato_4x5": "assets/clientes/posto-solimoes/principal-4x5.webp",
    "proporcoes": "1x1 600x600; 4x5 600x750",
-   "origem": "APP - POSTOS SOLIMOES/marca/logo-solimoes-original.jpg",
    "descricao_verificada": "logo aberta e conferida"
   }
  },
@@ -325,14 +274,12 @@
    {
     "tipo": "youtube",
     "handle_ou_url_publica": "(canal não identificado)",
-    "o_que_a_gente_faz": "Projeto 'YouTube' no portal (roteiro, edição, miniatura e publicação conforme o escopo do projeto)",
-    "status": "gestão provada pelo portal; identificador público a confirmar com o dono"
+    "o_que_a_gente_faz": "Projeto 'YouTube' no portal (roteiro, edição, miniatura e publicação conforme o escopo do projeto)"
    },
    {
     "tipo": "instagram",
     "handle_ou_url_publica": "@slimfit.marmitas (identificado por busca pública)",
-    "o_que_a_gente_faz": "Projetos de conteúdo no portal (reels, post, carrossel, card, corte)",
-    "status": "gestão provada pelo portal; identificador público a confirmar com o dono"
+    "o_que_a_gente_faz": "Projetos de conteúdo no portal (reels, post, carrossel, card, corte)"
    }
   ],
   "servicos": [
@@ -342,12 +289,6 @@
    "Contrato fixo"
   ],
   "desde": null,
-  "desde_obs": "data de início não registrada no portal (cadastro importado em 15/10/2026)",
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "fonte": "Portal Mentors OS (studio_clients/studio_projects, SELECT somente leitura, 11/12/2026)",
-  "observacoes": "Projetos no portal: YouTube, Reels, Card, Carrossel, Corte, Foto, Captação, Contrato Fixo, Avulso. A capa do cadastro é foto de banco de imagens (folha), descartada.",
-  "consentimento_cliente": "nao_registrado",
   "categoria": "empresa",
   "logo_status": "ok",
   "avatar": null,
@@ -355,12 +296,10 @@
    "handle": "@slimfit.marmitas",
    "url": "https://www.instagram.com/slimfit.marmitas/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. portovelho.congeladosslimfit.com.br (site oficial, loja Porto Velho) linka instagram.com/slimfit.marmitas; bio \"SLIM FIT marmita saudável congelada PVH e Ariquemes\".",
    "outros": []
   },
   "ordem": 6,
   "visivel": true,
-  "fonte_drive": "portal (logo); A/Bruna e Márcio/02 - Slim Fit (só capas de conteúdo, não usadas)",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "logo",
@@ -368,7 +307,6 @@
    "thumb": "assets/clientes/slim-fit/principal-1x1-thumb.webp",
    "retrato_4x5": "assets/clientes/slim-fit/principal-4x5.webp",
    "proporcoes": "1x1 600x600; 4x5 600x750",
-   "origem": "logo Slim Fit (portal)",
    "descricao_verificada": "logo aberta e conferida"
   }
  },
@@ -404,30 +342,20 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@aquientrenos.psi",
    "url": "https://www.instagram.com/aquientrenos.psi/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\").",
    "outros": []
   },
   "ordem": 7,
   "visivel": true,
-  "fonte_drive": "A/Aqui Entre Nós; portal (arte do ícone como avatar)",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "avatar_instagram",
    "arquivo": "assets/clientes/aqui-entre-nos/avatar-1x1.webp",
    "thumb": "assets/clientes/aqui-entre-nos/avatar-1x1-thumb.webp",
    "proporcoes": "1x1 600x600 (fonte 150x150, maior resolução pública)",
-   "origem": "https://www.instagram.com/aquientrenos.psi/ (og:image, anônimo, 11/12/2026)",
    "descricao_verificada": "avatar aberto e conferido (adulto(s), sem menor/documento)"
   }
  },
@@ -446,29 +374,19 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@brasildigitaltelecom",
    "url": "https://www.instagram.com/brasildigitaltelecom/",
-   "status": "confirmado",
-   "evidencia": "Dono confirmou em 2026-12-11 que o cliente e a Brasil Digital e que @brasildigitaltelecom esta correto.",
-   "o_que_falta": "Dono confirmar se o cliente é a Brasil Digital Telecom."
+   "status": "confirmado"
   },
   "ordem": 8,
   "visivel": true,
-  "fonte_drive": "B/Brasil Digital (só contrato, não baixado)",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "avatar_instagram",
    "arquivo": "assets/clientes/brasil-digital/avatar-1x1.webp",
    "thumb": "assets/clientes/brasil-digital/avatar-1x1-thumb.webp",
    "proporcoes": "1x1 600x600 (fonte 150x150, maior resolução pública)",
-   "origem": "https://www.instagram.com/brasildigitaltelecom/ (og:image, anônimo, 11/12/2026)",
    "descricao_verificada": "avatar aberto e conferido (adulto(s), sem menor/documento)"
   },
   "card_tipografico": true,
@@ -489,30 +407,20 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@conexaoempresarial360",
    "url": "https://www.instagram.com/conexaoempresarial360/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\").",
    "outros": []
   },
   "ordem": 9,
   "visivel": true,
-  "fonte_drive": "B/Conexão 360 (só contrato, não baixado)",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "avatar_instagram",
    "arquivo": "assets/clientes/conexao-360/avatar-1x1.webp",
    "thumb": "assets/clientes/conexao-360/avatar-1x1-thumb.webp",
    "proporcoes": "1x1 600x600 (fonte 150x150, maior resolução pública)",
-   "origem": "https://www.instagram.com/conexaoempresarial360/ (og:image, anônimo, 11/12/2026)",
    "descricao_verificada": "avatar aberto e conferido (adulto(s), sem menor/documento)"
   },
   "card_tipografico": true,
@@ -533,30 +441,20 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@plenitude.educacao",
    "url": "https://www.instagram.com/plenitude.educacao/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\").",
    "outros": []
   },
   "ordem": 10,
   "visivel": true,
-  "fonte_drive": "B/Plenitude (apostila e aula, não baixadas)",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "avatar_instagram",
    "arquivo": "assets/clientes/plenitude/avatar-1x1.webp",
    "thumb": "assets/clientes/plenitude/avatar-1x1-thumb.webp",
    "proporcoes": "1x1 600x600 (fonte 150x150, maior resolução pública)",
-   "origem": "https://www.instagram.com/plenitude.educacao/ (og:image, anônimo, 11/12/2026)",
    "descricao_verificada": "avatar aberto e conferido (adulto(s), sem menor/documento)"
   },
   "card_tipografico": true,
@@ -577,22 +475,13 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": null,
    "url": null,
-   "status": "nao_encontrado",
-   "evidencia": "Busca web (<nome> Porto Velho instagram / Rondônia) sem perfil ligado ao cliente por site oficial, ficha ou material do Drive.",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\")."
+   "status": "nao_encontrado"
   },
   "ordem": 11,
   "visivel": true,
-  "fonte_drive": "A/Associação (nome completo a confirmar com o dono)",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "nao_encontrado",
   "imagem_principal": {
    "tipo": "logo",
@@ -600,11 +489,10 @@
    "thumb": "assets/clientes/associacao/principal-1x1-thumb.webp",
    "retrato_4x5": "assets/clientes/associacao/principal-4x5.webp",
    "proporcoes": "1x1 600x600; 4x5 600x750; fundo branco #FFFFFF",
-   "origem": "LOGO - ASCEF.pdf enviado pelo dono (versão colorida, lado esquerdo do PDF)",
    "descricao_verificada": "Logo ASCEF em letras arredondadas azul-petróleo, marrom, laranja-escuro, laranja e laranja-claro com folha branca no F; texto 'Associação Cultural, Educacional e de Promoção Social do Bairro Flamboyant'."
   },
   "sigla": "ASCEF",
-  "nota_instagram": "dono enviou logo; sem instagram por enquanto"
+  "sem_instagram": true
  },
  {
   "slug": "bruna-londono",
@@ -628,20 +516,17 @@
    {
     "tipo": "youtube",
     "handle_ou_url_publica": "youtube.com/@Bruna.londono (identificado por busca pública)",
-    "o_que_a_gente_faz": "Projeto 'YouTube' no portal (roteiro, edição, miniatura e publicação conforme o escopo do projeto)",
-    "status": "gestão provada pelo portal; identificador público a confirmar com o dono"
+    "o_que_a_gente_faz": "Projeto 'YouTube' no portal (roteiro, edição, miniatura e publicação conforme o escopo do projeto)"
    },
    {
     "tipo": "meta_business",
     "handle_ou_url_publica": "(não identificado)",
-    "o_que_a_gente_faz": "Projeto 'Tráfego' no portal (gestão de tráfego pago; plataforma de anúncio não registrada no portal)",
-    "status": "gestão provada pelo portal; identificador público a confirmar com o dono"
+    "o_que_a_gente_faz": "Projeto 'Tráfego' no portal (gestão de tráfego pago; plataforma de anúncio não registrada no portal)"
    },
    {
     "tipo": "instagram",
     "handle_ou_url_publica": "@bruna.londono (identificado por busca pública)",
-    "o_que_a_gente_faz": "Projetos de conteúdo no portal (reels, post, carrossel, card, corte)",
-    "status": "gestão provada pelo portal; identificador público a confirmar com o dono"
+    "o_que_a_gente_faz": "Projetos de conteúdo no portal (reels, post, carrossel, card, corte)"
    }
   ],
   "servicos": [
@@ -653,12 +538,6 @@
    "Cobrança mensal"
   ],
   "desde": null,
-  "desde_obs": "data de início não registrada no portal (cadastro importado em 15/10/2026)",
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "fonte": "Portal Mentors OS (studio_clients/studio_projects, SELECT somente leitura, 11/12/2026)",
-  "observacoes": "Logo oficial M100K da pasta Identidade do Drive. Duas peças de conteúdo como fotos (sem fotos pessoais/família, descartadas).",
-  "consentimento_cliente": "nao_registrado",
   "categoria": "profissional",
   "logo_status": "ok",
   "avatar": null,
@@ -666,7 +545,6 @@
    "handle": "@bruna.londono",
    "url": "https://www.instagram.com/bruna.londono/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
    "outros": [
     {
      "handle": "@marciolondono",
@@ -680,7 +558,6 @@
   },
   "ordem": 14,
   "visivel": true,
-  "fonte_drive": "A/Bruna e Márcio/01 - Bruna Londono/03 - Identidade M100K (logo); B/Bruna e Márcio (só contrato, não baixado)",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "logo",
@@ -688,7 +565,6 @@
    "thumb": "assets/clientes/bruna-londono/principal-1x1-thumb.webp",
    "retrato_4x5": "assets/clientes/bruna-londono/principal-4x5.webp",
    "proporcoes": "1x1 600x600; 4x5 600x750",
-   "origem": "A/Bruna e Márcio/01 - Bruna Londono/03 - Identidade M100K/LOGOS M100K (Oficial)/",
    "descricao_verificada": "logo aberta e conferida"
   }
  },
@@ -720,16 +596,10 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@alarissapires",
    "url": "https://www.instagram.com/alarissapires/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\").",
    "outros": [
     {
      "handle": "@triunfofemininooficial",
@@ -739,9 +609,6 @@
   },
   "ordem": 15,
   "visivel": true,
-  "fonte_drive": "A/Larissa Pires/Identidade (logo Triunfo Feminino, foto de perfil); fotos: Curso/1 - Originais/Sony/JPG",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "logo",
@@ -749,7 +616,6 @@
    "thumb": "assets/clientes/larissa-pires/principal-1x1-thumb.webp",
    "retrato_4x5": "assets/clientes/larissa-pires/principal-4x5.webp",
    "proporcoes": "1x1 600x600; 4x5 600x750",
-   "origem": "A/Larissa Pires/Identidade/Logo - Triunfo Feminino Cast/",
    "descricao_verificada": "logo aberta e conferida"
   }
  },
@@ -781,30 +647,20 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@mauricioamaral",
    "url": "https://www.instagram.com/mauricioamaral/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\").",
    "outros": []
   },
   "ordem": 16,
   "visivel": true,
-  "fonte_drive": "A/Mauricio Amaral (criativos e fotos)",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "avatar_instagram",
    "arquivo": "assets/clientes/mauricio-amaral/avatar-1x1.webp",
    "thumb": "assets/clientes/mauricio-amaral/avatar-1x1-thumb.webp",
    "proporcoes": "1x1 600x600 (fonte 150x150, maior resolução pública)",
-   "origem": "https://www.instagram.com/mauricioamaral/ (og:image, anônimo, 11/12/2026)",
    "descricao_verificada": "avatar aberto e conferido (adulto(s), sem menor/documento)"
   }
  },
@@ -840,30 +696,20 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@patriciapimenta_ma",
    "url": "https://www.instagram.com/patriciapimenta_ma/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\").",
    "outros": []
   },
   "ordem": 17,
   "visivel": true,
-  "fonte_drive": "A/Patrícia Pimenta (Pimenta Cast); B/Patricia Pimenta (só contrato/NF, não baixado)",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "avatar_instagram",
    "arquivo": "assets/clientes/patricia-pimenta/avatar-1x1.webp",
    "thumb": "assets/clientes/patricia-pimenta/avatar-1x1-thumb.webp",
    "proporcoes": "1x1 600x600 (fonte 150x150, maior resolução pública)",
-   "origem": "https://www.instagram.com/patriciapimenta_ma/ (og:image, anônimo, 11/12/2026)",
    "descricao_verificada": "avatar aberto e conferido (adulto(s), sem menor/documento)"
   }
  },
@@ -899,30 +745,20 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@ligianazareno_",
    "url": "https://www.instagram.com/ligianazareno_/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\").",
    "outros": []
   },
   "ordem": 18,
   "visivel": true,
-  "fonte_drive": "A/Lígia Nazareno/01 - Foto",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "avatar_instagram",
    "arquivo": "assets/clientes/ligia-nazareno/avatar-1x1.webp",
    "thumb": "assets/clientes/ligia-nazareno/avatar-1x1-thumb.webp",
    "proporcoes": "1x1 600x600 (fonte 150x150, maior resolução pública)",
-   "origem": "https://www.instagram.com/ligianazareno_/ (og:image, anônimo, 11/12/2026)",
    "descricao_verificada": "avatar aberto e conferido (adulto(s), sem menor/documento)"
   }
  },
@@ -941,30 +777,20 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@aikocontabilidade",
    "url": "https://www.instagram.com/aikocontabilidade/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\").",
    "outros": []
   },
   "ordem": 19,
   "visivel": true,
-  "fonte_drive": "A/Aiko (só vídeos e 2 HEIC, nenhuma imagem utilizável)",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "avatar_instagram",
    "arquivo": "assets/clientes/aiko/avatar-1x1.webp",
    "thumb": "assets/clientes/aiko/avatar-1x1-thumb.webp",
    "proporcoes": "1x1 600x600 (fonte 150x150, maior resolução pública)",
-   "origem": "https://www.instagram.com/aikocontabilidade/ (og:image, anônimo, 11/12/2026)",
    "descricao_verificada": "avatar aberto e conferido (adulto(s), sem menor/documento)"
   }
  },
@@ -983,16 +809,10 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@ctapremium_oficina",
    "url": "https://www.instagram.com/ctapremium_oficina/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\").",
    "outros": [
     {
      "handle": "@ailton_cta",
@@ -1002,16 +822,12 @@
   },
   "ordem": 20,
   "visivel": true,
-  "fonte_drive": "B/Ailton Piedade (só contrato/comprovantes, não baixados)",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "avatar_instagram",
    "arquivo": "assets/clientes/ailton-piedade/avatar-1x1.webp",
    "thumb": "assets/clientes/ailton-piedade/avatar-1x1-thumb.webp",
    "proporcoes": "1x1 600x600 (fonte 150x150, maior resolução pública)",
-   "origem": "https://www.instagram.com/ctapremium_oficina/ (og:image, anônimo, 11/12/2026)",
    "descricao_verificada": "avatar aberto e conferido (adulto(s), sem menor/documento)"
   },
   "card_tipografico": true,
@@ -1032,30 +848,20 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@manualves01",
    "url": "https://www.instagram.com/manualves01/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\").",
    "outros": []
   },
   "ordem": 21,
   "visivel": true,
-  "fonte_drive": "B/Manu Alves (só contrato, não baixado)",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "avatar_instagram",
    "arquivo": "assets/clientes/manu-alves/avatar-1x1.webp",
    "thumb": "assets/clientes/manu-alves/avatar-1x1-thumb.webp",
    "proporcoes": "1x1 600x600 (fonte 150x150, maior resolução pública)",
-   "origem": "https://www.instagram.com/manualves01/ (og:image, anônimo, 11/12/2026)",
    "descricao_verificada": "avatar aberto e conferido (adulto(s), sem menor/documento)"
   },
   "card_tipografico": true,
@@ -1076,61 +882,46 @@
    {
     "arquivo": "assets/clientes/herika-fontenele/foto-1.webp",
     "thumb": "assets/clientes/herika-fontenele/foto-1-thumb.webp",
-    "descricao": "Hérika de óculos e camisa azul, sorrindo; arte de campanha 'Saúde é direito, saúde é dignidade!' (22122, PL).",
-    "origem": "Drive A/Hérika Fontenele/01 - Vídeo/01 - Editado/01/01 Capa.jpg"
+    "descricao": "Hérika de óculos e camisa azul, sorrindo; arte de campanha 'Saúde é direito, saúde é dignidade!' (22122, PL)."
    },
    {
     "arquivo": "assets/clientes/herika-fontenele/foto-2.webp",
     "thumb": "assets/clientes/herika-fontenele/foto-2-thumb.webp",
-    "descricao": "Hérika de óculos e camisa azul em perfil; arte 'Saúde é coisa séria!' (22122).",
-    "origem": "Drive A/Hérika Fontenele/01 - Vídeo/01 - Editado/02/02 Capa.jpg"
+    "descricao": "Hérika de óculos e camisa azul em perfil; arte 'Saúde é coisa séria!' (22122)."
    },
    {
     "arquivo": "assets/clientes/herika-fontenele/foto-3.webp",
     "thumb": "assets/clientes/herika-fontenele/foto-3-thumb.webp",
-    "descricao": "Hérika de óculos escuros e camisa branca fazendo sinal de paz com as duas mãos; arte 'Contagem regressiva!' (22122).",
-    "origem": "Drive A/Hérika Fontenele/01 - Vídeo/01 - Editado/03/03 Capa.jpg"
+    "descricao": "Hérika de óculos escuros e camisa branca fazendo sinal de paz com as duas mãos; arte 'Contagem regressiva!' (22122)."
    },
    {
     "arquivo": "assets/clientes/herika-fontenele/foto-4.webp",
     "thumb": "assets/clientes/herika-fontenele/foto-4-thumb.webp",
-    "descricao": "Hérika de camisa branca com adesivo da campanha em rua de terra; capa de vídeo 22122.",
-    "origem": "Drive A/Hérika Fontenele/01 - Vídeo/01 - Editado/05/05 Capa.jpg"
+    "descricao": "Hérika de camisa branca com adesivo da campanha em rua de terra; capa de vídeo 22122."
    },
    {
     "arquivo": "assets/clientes/herika-fontenele/foto-5.webp",
     "thumb": "assets/clientes/herika-fontenele/foto-5-thumb.webp",
-    "descricao": "Hérika de óculos e camisa branca com adesivo, em rua com muro de tijolos; capa de vídeo 22122.",
-    "origem": "Drive A/Hérika Fontenele/01 - Vídeo/01 - Editado/07/07 Capa.jpg"
+    "descricao": "Hérika de óculos e camisa branca com adesivo, em rua com muro de tijolos; capa de vídeo 22122."
    }
   ],
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@herika_fontenele",
    "url": "https://www.instagram.com/herika_fontenele/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\").",
    "outros": []
   },
   "ordem": 22,
   "visivel": true,
-  "fonte_drive": "A/Hérika Fontenele/01 - Vídeo/01 - Editado (capas 01,02,03,05,07); B/Herika Fontenele só contratos e NFs (nada usado); perfil: Instagram público",
-  "observacoes": "Cliente de comunicação política da Mentors; dono decidiu em 11/12/2026 que campanha, foto de perfil e trabalhos podem aparecer. 5 capas de vídeo/artes de campanha (adultos, sem documentos). Descartadas: capa com multidão (possíveis menores), capa com cartaz de outro candidato, capa com terceiros de costas.",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "avatar_instagram",
    "arquivo": "assets/clientes/herika-fontenele/avatar-1x1.webp",
    "thumb": "assets/clientes/herika-fontenele/avatar-1x1-thumb.webp",
    "proporcoes": "1x1 600x600 (fonte 150x150, maior resolução pública)",
-   "origem": "https://www.instagram.com/herika_fontenele/ (og:image, anônimo, 11/12/2026)",
    "descricao_verificada": "avatar aberto e conferido: mulher adulta de roupa branca sentada em banco de praça, sem menor/documento"
   },
   "card_tipografico": false,
@@ -1162,12 +953,6 @@
    "Produção do próprio podcast"
   ],
   "desde": null,
-  "desde_obs": "data de início não registrada no portal (cadastro importado em 15/10/2026)",
-  "autorizacao_uso": "marca_propria",
-  "pode_aparecer_no_mock": true,
-  "fonte": "Portal Mentors OS (studio_clients/studio_projects, SELECT somente leitura, 11/12/2026)",
-  "observacoes": "Marca da própria Mentors; os 3 vídeos do site atual estão em mentors-podcast/yt no mock.",
-  "consentimento_cliente": "nao_registrado",
   "categoria": "projeto",
   "logo_status": "ok",
   "avatar": null,
@@ -1175,12 +960,10 @@
    "handle": "@mentorspdc",
    "url": "https://www.instagram.com/mentorspdc/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. mentorsstudio.com.br (site oficial do próprio estúdio) linka instagram.com/mentorspdc ao lado de @mentorsstudio, na seção do podcast.",
    "outros": []
   },
   "ordem": 12,
   "visivel": true,
-  "fonte_drive": "portal (logo e foto já existentes); B/Mentors Podcast (contratos e termos, não baixados)",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "logo",
@@ -1188,7 +971,6 @@
    "thumb": "assets/clientes/mentors-podcast/principal-1x1-thumb.webp",
    "retrato_4x5": "assets/clientes/mentors-podcast/principal-4x5.webp",
    "proporcoes": "1x1 600x600; 4x5 600x750",
-   "origem": "logo Mentors (portal)",
    "descricao_verificada": "logo aberta e conferida"
   }
  },
@@ -1207,30 +989,20 @@
   "canais": [],
   "servicos": [],
   "desde": null,
-  "desde_obs": null,
-  "autorizacao_uso": "dono_autorizou_2026-12-11",
-  "pode_aparecer_no_mock": true,
-  "consentimento_cliente": "nao_registrado",
   "instagram": {
    "handle": "@desembaracandoaconversa",
    "url": "https://www.instagram.com/desembaracandoaconversa/",
    "status": "confirmado",
-   "evidencia": "Informado pelo dono em 2026-12-11. ",
-   "o_que_falta": "Dono informar o @ (ou \"sem instagram\").",
    "outros": []
   },
   "ordem": 13,
   "visivel": true,
-  "fonte_drive": "B/Desembaraçando a Conversa (só contrato, não baixado)",
-  "observacoes": "",
-  "fonte": "Pastas do Drive do dono (A e B) e/ou portal Mentors OS, 11/12/2026",
   "instagram_status": "confirmado",
   "imagem_principal": {
    "tipo": "avatar_instagram",
    "arquivo": "assets/clientes/desembaracando-a-conversa/avatar-1x1.webp",
    "thumb": "assets/clientes/desembaracando-a-conversa/avatar-1x1-thumb.webp",
    "proporcoes": "1x1 600x600 (fonte 150x150, maior resolução pública)",
-   "origem": "https://www.instagram.com/desembaracandoaconversa/ (og:image, anônimo, 11/12/2026)",
    "descricao_verificada": "avatar aberto e conferido (adulto(s), sem menor/documento)"
   },
   "card_tipografico": true,

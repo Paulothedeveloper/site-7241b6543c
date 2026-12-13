@@ -1,4 +1,4 @@
-/* Projetos PRÓPRIOS em destaque (rev5). Fontes: assets/portal (prints reais, conta ALPHA de demonstração), assets/projetos/hub-escritorio (print real do Hub com avatares de teste), js/data.js (descrição e stack). */
+/* Projetos próprios em destaque */
 window.PROJETOS_PROPRIOS=[
 {slug:'mentors-os',nome:'Mentors OS',tipo:'software/portal',destaque:true,status:'terminado',autorizacao:'proprio',
  resumo:'O portal e o site do próprio estúdio. O cliente acompanha entregas, aprova, conversa, vê pagamentos, contrato e reuniões. A equipe trabalha em quadro de tarefas, reservas e fichas de cliente. Em produção.',
