@@ -11,32 +11,27 @@
    "IA em nuvem"
   ],
   "status": "terminado",
-  "evidencia": "Publicado na Google Play (README do repo) e release v0.48.0 no GitHub",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/vorath/01.webp",
     "thumb": "assets/projetos/vorath/01-thumb.webp",
-    "legenda": "O Mestre narrando a cena",
-    "origem": "Vorath-showcase/assets/screenshots/04.png"
+    "legenda": "O Mestre narrando a cena"
    },
    {
     "arquivo": "assets/projetos/vorath/02.webp",
     "thumb": "assets/projetos/vorath/02-thumb.webp",
-    "legenda": "Aventura em andamento",
-    "origem": "Vorath-showcase/assets/screenshots/01.png"
+    "legenda": "Aventura em andamento"
    },
    {
     "arquivo": "assets/projetos/vorath/03.webp",
     "thumb": "assets/projetos/vorath/03-thumb.webp",
-    "legenda": "Escolha de classe",
-    "origem": "Vorath-showcase/assets/shot-classe.png"
+    "legenda": "Escolha de classe"
    },
    {
     "arquivo": "assets/projetos/vorath/04.webp",
     "thumb": "assets/projetos/vorath/04-thumb.webp",
-    "legenda": "Tela inicial",
-    "origem": "Vorath-showcase/assets/screenshots/05.png"
+    "legenda": "Tela inicial"
    }
   ],
   "link": "https://play.google.com/store/apps/details?id=com.paulo.vorath_rpg",
@@ -55,32 +50,27 @@
    "Kotlin"
   ],
   "status": "terminado",
-  "evidencia": "Google Play (README) e release v3.12 no GitHub",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/mirage/01.webp",
     "thumb": "assets/projetos/mirage/01-thumb.webp",
-    "legenda": "Tela principal: midia, texto e destinos",
-    "origem": "mirage-app/assets/screen-main.jpg"
+    "legenda": "Tela principal: midia, texto e destinos"
    },
    {
     "arquivo": "assets/projetos/mirage/02.webp",
     "thumb": "assets/projetos/mirage/02-thumb.webp",
-    "legenda": "Plano Mirage Pro",
-    "origem": "mirage-app/assets/screen-share.jpg"
+    "legenda": "Plano Mirage Pro"
    },
    {
     "arquivo": "assets/projetos/mirage/03.webp",
     "thumb": "assets/projetos/mirage/03-thumb.webp",
-    "legenda": "Tutorial de boas-vindas",
-    "origem": "mirage-app/assets/screen-tutorial.jpg"
+    "legenda": "Tutorial de boas-vindas"
    },
    {
     "arquivo": "assets/projetos/mirage/04.webp",
     "thumb": "assets/projetos/mirage/04-thumb.webp",
-    "legenda": "Configuracoes",
-    "origem": "mirage-app/assets/screen-select.jpg"
+    "legenda": "Configuracoes"
    }
   ],
   "link": "https://paulocodex.com/p/mirage",
@@ -102,20 +92,17 @@
    "Android"
   ],
   "status": "terminado",
-  "evidencia": "Site no ar (ellae.app) e release v1.9.43 no GitHub",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/ellae/01.webp",
     "thumb": "assets/projetos/ellae/01-thumb.webp",
-    "legenda": "Arte da ficha da loja (ilustracao de divulgacao, nao e tela do app)",
-    "origem": "ellae-app/assets/print-1.jpg"
+    "legenda": "Arte da ficha da loja (ilustracao de divulgacao, nao e tela do app)"
    },
    {
     "arquivo": "assets/projetos/ellae/02.webp",
     "thumb": "assets/projetos/ellae/02-thumb.webp",
-    "legenda": "Arte da ficha da loja: perfis verificados",
-    "origem": "ellae-app/assets/print-4.jpg"
+    "legenda": "Arte da ficha da loja: perfis verificados"
    }
   ],
   "link": "https://ellae.app",
@@ -136,32 +123,27 @@
    "PWA"
   ],
   "status": "terminado",
-  "evidencia": "Em producao em torqueoficina.com.br (README: status producao)",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/torque/01.webp",
     "thumb": "assets/projetos/torque/01-thumb.webp",
-    "legenda": "Calculadora de custo homem/hora",
-    "origem": "torque-app/assets/app-calculadoras.png"
+    "legenda": "Calculadora de custo homem/hora"
    },
    {
     "arquivo": "assets/projetos/torque/02.webp",
     "thumb": "assets/projetos/torque/02-thumb.webp",
-    "legenda": "Inicio do app",
-    "origem": "torque-app/assets/app-inicio.png"
+    "legenda": "Inicio do app"
    },
    {
     "arquivo": "assets/projetos/torque/03.webp",
     "thumb": "assets/projetos/torque/03-thumb.webp",
-    "legenda": "Landing page (tema claro)",
-    "origem": "torque-app/assets/landing-light.png"
+    "legenda": "Landing page (tema claro)"
    },
    {
     "arquivo": "assets/projetos/torque/04.webp",
     "thumb": "assets/projetos/torque/04-thumb.webp",
-    "legenda": "Planos",
-    "origem": "torque-app/assets/landing-planos.png"
+    "legenda": "Planos"
    }
   ],
   "link": "https://torqueoficina.com.br",
@@ -181,32 +163,27 @@
    "JavaScript"
   ],
   "status": "terminado",
-  "evidencia": "No ar em beybox.com.br (README do repo)",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/beybox/01.webp",
     "thumb": "assets/projetos/beybox/01-thumb.webp",
-    "legenda": "Home",
-    "origem": "BeyBox/docs/apresentacao/assets/screen-home.png"
+    "legenda": "Home"
    },
    {
     "arquivo": "assets/projetos/beybox/02.webp",
     "thumb": "assets/projetos/beybox/02-thumb.webp",
-    "legenda": "Ofertas a venda",
-    "origem": "BeyBox/docs/apresentacao/assets/screen-ofertas.png"
+    "legenda": "Ofertas a venda"
    },
    {
     "arquivo": "assets/projetos/beybox/03.webp",
     "thumb": "assets/projetos/beybox/03-thumb.webp",
-    "legenda": "Como funciona (escrow)",
-    "origem": "BeyBox/docs/apresentacao/assets/screen-como-funciona.png"
+    "legenda": "Como funciona (escrow)"
    },
    {
     "arquivo": "assets/projetos/beybox/04.webp",
     "thumb": "assets/projetos/beybox/04-thumb.webp",
-    "legenda": "Avaliador de colecao",
-    "origem": "BeyBox/docs/apresentacao/assets/screen-avaliador.png"
+    "legenda": "Avaliador de colecao"
    }
   ],
   "link": "https://beybox.com.br",
@@ -227,32 +204,27 @@
    "Python"
   ],
   "status": "terminado",
-  "evidencia": "Releases blade-v1.3 e blade-app v0.7.56; README: a venda",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/blade/01.webp",
     "thumb": "assets/projetos/blade/01-thumb.webp",
-    "legenda": "BLADE Color: antes e depois e biblioteca de looks (imagem de demonstracao do README)",
-    "origem": "blade/assets/blade-color-app.png"
+    "legenda": "BLADE Color: antes e depois e biblioteca de looks (imagem de demonstracao do README)"
    },
    {
     "arquivo": "assets/projetos/blade/02.webp",
     "thumb": "assets/projetos/blade/02-thumb.webp",
-    "legenda": "BLADE Color Pro: deteccao de camera e looks",
-    "origem": "blade/assets/blade-color-pro.png"
+    "legenda": "BLADE Color Pro: deteccao de camera e looks"
    },
    {
     "arquivo": "assets/projetos/blade/03.webp",
     "thumb": "assets/projetos/blade/03-thumb.webp",
-    "legenda": "BLADE Subs: estilos de legenda",
-    "origem": "blade/assets/blade-subs-estilizar.png"
+    "legenda": "BLADE Subs: estilos de legenda"
    },
    {
     "arquivo": "assets/projetos/blade/04.webp",
     "thumb": "assets/projetos/blade/04-thumb.webp",
-    "legenda": "BLADE Subs: cortes automaticos",
-    "origem": "blade/assets/blade-subs-cortar.png"
+    "legenda": "BLADE Subs: cortes automaticos"
    }
   ],
   "link": "https://paulocodex.com/p/blade",
@@ -278,7 +250,6 @@
    "yt-dlp"
   ],
   "status": "em finalizacao",
-  "evidencia": "PC: versão 0.9.367 (tag v0.9.367, instalador Windows). App Android Prisma Baixador: release v1.4.0.",
   "ano": 2026,
   "link": null,
   "autorizacao": "proprio",
@@ -288,14 +259,12 @@
    {
     "arquivo": "assets/projetos/prisma/01.webp",
     "thumb": "assets/projetos/prisma/01-thumb.webp",
-    "legenda": "Boas-vindas do PRISMA no Windows (v0.9.367)",
-    "origem": "janela do app instalado em Windows (prisma.exe) capturada com PrintWindow em 2026-12-11; recorte só do diálogo, sem miniaturas da biblioteca"
+    "legenda": "Boas-vindas do PRISMA no Windows (v0.9.367)"
    },
    {
     "arquivo": "assets/projetos/prisma-baixador/01.webp",
     "thumb": "assets/projetos/prisma-baixador/01-thumb.webp",
-    "legenda": "Tela inicial: cole o link, escolha Vídeo ou Áudio e a qualidade (app Prisma Baixador)",
-    "origem": "APK PRISMA-Baixador-1.4.0-universal (release público GitHub Paulothedeveloper/prisma-baixador) instalado no emulador Android; captura adb screencap 2026-12-11"
+    "legenda": "Tela inicial: cole o link, escolha Vídeo ou Áudio e a qualidade (app Prisma Baixador)"
    }
   ],
   "ordem": 7,
@@ -303,14 +272,12 @@
    {
     "plataforma": "PC (Windows)",
     "nome": "PRISMA",
-    "status": "em finalizacao",
-    "evidencia": "Versao 0.9.367 (tag v0.9.367 no repo privado, instalador Windows publico); ainda abaixo de 1.0 e versao mobile sem publicacao em loja"
+    "status": "em finalizacao"
    },
    {
     "plataforma": "App Android",
     "nome": "Prisma Baixador",
     "status": "terminado",
-    "evidencia": "Release v1.4.0 (APK) no GitHub",
     "link": "https://github.com/Paulothedeveloper/prisma-baixador"
    }
   ]
@@ -327,26 +294,22 @@
    "TypeScript"
   ],
   "status": "terminado",
-  "evidencia": "Releases v0.83.14 (quartzo-app) e v0.80.2; Windows e macOS",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/quartzo/01.webp",
     "thumb": "assets/projetos/quartzo/01-thumb.webp",
-    "legenda": "Editor com cofre e propriedades",
-    "origem": "quartzo-app/preview.png"
+    "legenda": "Editor com cofre e propriedades"
    },
    {
     "arquivo": "assets/projetos/quartzo/02.webp",
     "thumb": "assets/projetos/quartzo/02-thumb.webp",
-    "legenda": "Leitor de PDF com busca e destaques",
-    "origem": "quartzo-app/assets/quartzo-pdf-reader.png"
+    "legenda": "Leitor de PDF com busca e destaques"
    },
    {
     "arquivo": "assets/projetos/quartzo/03.webp",
     "thumb": "assets/projetos/quartzo/03-thumb.webp",
-    "legenda": "Absorver PDF como nota",
-    "origem": "quartzo-app/assets/quartzo-absorb.png"
+    "legenda": "Absorver PDF como nota"
    }
   ],
   "link": "https://paulocodex.com/p/quartzo",
@@ -366,20 +329,17 @@
    "JavaScript"
   ],
   "status": "terminado",
-  "evidencia": "Release v0.6.43 publica no GitHub (status: gratis)",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/codex-ig/01.webp",
     "thumb": "assets/projetos/codex-ig/01-thumb.webp",
-    "legenda": "Estudio: nota da legenda",
-    "origem": "codex-ig-desktop/docs/screen-estudio-nota.png"
+    "legenda": "Estudio: nota da legenda"
    },
    {
     "arquivo": "assets/projetos/codex-ig/02.webp",
     "thumb": "assets/projetos/codex-ig/02-thumb.webp",
-    "legenda": "Baixar mídia de perfil público",
-    "origem": "codex-ig-desktop/docs/screen-baixar.png"
+    "legenda": "Baixar mídia de perfil público"
    }
   ],
   "link": "https://github.com/Paulothedeveloper/codex-ig-desktop/releases/latest",
@@ -399,14 +359,12 @@
    "React"
   ],
   "status": "terminado",
-  "evidencia": "Release v1.2.12 (ludex-app) com downloads publicos",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/ludex/01.webp",
     "thumb": "assets/projetos/ludex/01-thumb.webp",
-    "legenda": "Arte oficial do repositorio (nao e tela do app)",
-    "origem": "ludex/docs/social-preview.png"
+    "legenda": "Arte oficial do repositorio (nao e tela do app)"
    }
   ],
   "link": "https://paulocodex.com/p/ludex",
@@ -426,32 +384,27 @@
    "React"
   ],
   "status": "terminado",
-  "evidencia": "Releases ate v1.6.30 no GitHub (privado)",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/freya/01.webp",
     "thumb": "assets/projetos/freya/01-thumb.webp",
-    "legenda": "Assistente",
-    "origem": "freya-app/tests/e2e/visual-ref/assistente-1440x900-escuro.png"
+    "legenda": "Assistente"
    },
    {
     "arquivo": "assets/projetos/freya/02.webp",
     "thumb": "assets/projetos/freya/02-thumb.webp",
-    "legenda": "Biblioteca de agentes",
-    "origem": "freya-app/tests/e2e/visual-ref/biblioteca-1440x900-escuro.png"
+    "legenda": "Biblioteca de agentes"
    },
    {
     "arquivo": "assets/projetos/freya/03.webp",
     "thumb": "assets/projetos/freya/03-thumb.webp",
-    "legenda": "Fluxo de sub-agentes",
-    "origem": "freya-app/tests/e2e/visual-ref/fluxo-1440x900-escuro.png"
+    "legenda": "Fluxo de sub-agentes"
    },
    {
     "arquivo": "assets/projetos/freya/04.webp",
     "thumb": "assets/projetos/freya/04-thumb.webp",
-    "legenda": "Preferencias e temas",
-    "origem": "freya-app/tests/e2e/visual-ref/preferencias-1440x900-escuro.png"
+    "legenda": "Preferencias e temas"
    }
   ],
   "link": null,
@@ -471,26 +424,22 @@
    "Windows"
   ],
   "status": "terminado",
-  "evidencia": "Tag v3.1.0, repositorio publico com instalacao e FAQ",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/frameforge/01.webp",
     "thumb": "assets/projetos/frameforge/01-thumb.webp",
-    "legenda": "Perfil da maquina",
-    "origem": "FrameForge/docs/showcase/screen-inicio.png"
+    "legenda": "Perfil da maquina"
    },
    {
     "arquivo": "assets/projetos/frameforge/02.webp",
     "thumb": "assets/projetos/frameforge/02-thumb.webp",
-    "legenda": "Modulos e plano de ajustes",
-    "origem": "FrameForge/docs/showcase/screen-modulos.png"
+    "legenda": "Modulos e plano de ajustes"
    },
    {
     "arquivo": "assets/projetos/frameforge/03.webp",
     "thumb": "assets/projetos/frameforge/03-thumb.webp",
-    "legenda": "Rede e inicializacao",
-    "origem": "FrameForge/docs/showcase/screen-extras.png"
+    "legenda": "Rede e inicializacao"
    }
   ],
   "link": "https://github.com/Paulothedeveloper/FrameForge",
@@ -510,32 +459,27 @@
    "C#"
   ],
   "status": "terminado",
-  "evidencia": "Tag v2.7.0, repositorio publico",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/predatorforge/01.webp",
     "thumb": "assets/projetos/predatorforge/01-thumb.webp",
-    "legenda": "Painel com temperaturas",
-    "origem": "PredatorForge/docs/showcase/Dash.png"
+    "legenda": "Painel com temperaturas"
    },
    {
     "arquivo": "assets/projetos/predatorforge/02.webp",
     "thumb": "assets/projetos/predatorforge/02-thumb.webp",
-    "legenda": "Curvas de ventoinha",
-    "origem": "PredatorForge/docs/showcase/Fans.png"
+    "legenda": "Curvas de ventoinha"
    },
    {
     "arquivo": "assets/projetos/predatorforge/03.webp",
     "thumb": "assets/projetos/predatorforge/03-thumb.webp",
-    "legenda": "Iluminacao RGB",
-    "origem": "PredatorForge/docs/showcase/Light.png"
+    "legenda": "Iluminacao RGB"
    },
    {
     "arquivo": "assets/projetos/predatorforge/04.webp",
     "thumb": "assets/projetos/predatorforge/04-thumb.webp",
-    "legenda": "Sensores",
-    "origem": "PredatorForge/docs/showcase/Sensors.png"
+    "legenda": "Sensores"
    }
   ],
   "link": "https://github.com/Paulothedeveloper/PredatorForge",
@@ -555,26 +499,22 @@
    "WPF"
   ],
   "status": "terminado",
-  "evidencia": "Release v3.4.0 publica",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/vazante/01.webp",
     "thumb": "assets/projetos/vazante/01-thumb.webp",
-    "legenda": "Visao geral com mapa de blocos (dados de exemplo)",
-    "origem": "vazante/docs/screenshots/visao-geral.png"
+    "legenda": "Visao geral com mapa de blocos (dados de exemplo)"
    },
    {
     "arquivo": "assets/projetos/vazante/02.webp",
     "thumb": "assets/projetos/vazante/02-thumb.webp",
-    "legenda": "Limpeza com quarentena",
-    "origem": "vazante/docs/screenshots/limpeza.png"
+    "legenda": "Limpeza com quarentena"
    },
    {
     "arquivo": "assets/projetos/vazante/03.webp",
     "thumb": "assets/projetos/vazante/03-thumb.webp",
-    "legenda": "Recuperacao de arquivos",
-    "origem": "vazante/docs/screenshots/recuperacao.png"
+    "legenda": "Recuperacao de arquivos"
    }
   ],
   "link": "https://github.com/Paulothedeveloper/vazante",
@@ -596,32 +536,27 @@
    "Android"
   ],
   "status": "em finalizacao",
-  "evidencia": "Release v1.0.0 (privada) no GitHub; builds 1.0.1 e 1.0.2 (APK) validados em aparelho real; sem publicacao em loja confirmada",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/clube-fidelidade-postos/01.webp",
     "thumb": "assets/projetos/clube-fidelidade-postos/01-thumb.webp",
-    "legenda": "Início: preço do dia por posto e passe para o frentista",
-    "origem": "APP - POSTOS SOLIMOES/pesquisa/celular-real-1.0.2.png (screenshot em aparelho real, build 1.0.2)"
+    "legenda": "Início: preço do dia por posto e passe para o frentista"
    },
    {
     "arquivo": "assets/projetos/clube-fidelidade-postos/02.webp",
     "thumb": "assets/projetos/clube-fidelidade-postos/02-thumb.webp",
-    "legenda": "Abertura e entrada no Clube",
-    "origem": "APP - POSTOS SOLIMOES/entrega/v101-telas.png, recorte da 1ª tela (build 1.0.1, emulador)"
+    "legenda": "Abertura e entrada no Clube"
    },
    {
     "arquivo": "assets/projetos/clube-fidelidade-postos/03.webp",
     "thumb": "assets/projetos/clube-fidelidade-postos/03-thumb.webp",
-    "legenda": "Prêmios: sequência de 7 dias e roleta",
-    "origem": "APP - POSTOS SOLIMOES/entrega/v101-telas.png, recorte da 4ª tela"
+    "legenda": "Prêmios: sequência de 7 dias e roleta"
    },
    {
     "arquivo": "assets/projetos/clube-fidelidade-postos/04.webp",
     "thumb": "assets/projetos/clube-fidelidade-postos/04-thumb.webp",
-    "legenda": "Prêmio do dia e raspadinha",
-    "origem": "APP - POSTOS SOLIMOES/entrega/v101-telas.png, recorte da 5ª tela"
+    "legenda": "Prêmio do dia e raspadinha"
    }
   ],
   "link": null,
@@ -642,26 +577,22 @@
    "OpenGL ES"
   ],
   "status": "em finalizacao",
-  "evidencia": "Releases v2.7.1 no GitHub (privado), validacao em aparelho real registrada no vault; prints reais capturados em emulador Android (11/12/2026)",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/maxcam/01.webp",
     "thumb": "assets/projetos/maxcam/01-thumb.webp",
-    "legenda": "Camera com controles manuais (lente, shutter, foco, ISO, balanço de branco)",
-    "origem": "APP - MAXCAM/IMAX build com.paulocodex.maxcam, captura adb screencap no emulador Android, 2026-12-11 (cena de câmera virtual do emulador)"
+    "legenda": "Camera com controles manuais (lente, shutter, foco, ISO, balanço de branco)"
    },
    {
     "arquivo": "assets/projetos/maxcam/02.webp",
     "thumb": "assets/projetos/maxcam/02-thumb.webp",
-    "legenda": "Audio Studio: entrada, tom, filtro e preamp",
-    "origem": "mesma captura adb, aba Audio"
+    "legenda": "Audio Studio: entrada, tom, filtro e preamp"
    },
    {
     "arquivo": "assets/projetos/maxcam/03.webp",
     "thumb": "assets/projetos/maxcam/03-thumb.webp",
-    "legenda": "Ajustes: licença PRO, idioma, cor do tema, marca d'água",
-    "origem": "mesma captura adb, aba Settings"
+    "legenda": "Ajustes: licença PRO, idioma, cor do tema, marca d'água"
    }
   ],
   "link": null,
@@ -682,26 +613,22 @@
    "JavaScript"
   ],
   "status": "terminado",
-  "evidencia": "Release v1.0.0 (07/12/2026) e site no ar em esporteclubesolimoes.com.br (README e captura de 11/12/2026)",
   "ano": 2026,
   "imagens": [
    {
     "arquivo": "assets/projetos/site-clube-esportivo/01.webp",
     "thumb": "assets/projetos/site-clube-esportivo/01-thumb.webp",
-    "legenda": "Página inicial: último resultado e números do clube",
-    "origem": "captura Playwright/CDP de https://esporteclubesolimoes.com.br/ em 2026-12-11, 1440x900"
+    "legenda": "Página inicial: último resultado e números do clube"
    },
    {
     "arquivo": "assets/projetos/site-clube-esportivo/02.webp",
     "thumb": "assets/projetos/site-clube-esportivo/02-thumb.webp",
-    "legenda": "Jogos: resultados, vitórias e aproveitamento",
-    "origem": "captura de https://esporteclubesolimoes.com.br/jogos/ em 2026-12-11"
+    "legenda": "Jogos: resultados, vitórias e aproveitamento"
    },
    {
     "arquivo": "assets/projetos/site-clube-esportivo/03.webp",
     "thumb": "assets/projetos/site-clube-esportivo/03-thumb.webp",
-    "legenda": "Notícias do clube e na imprensa",
-    "origem": "captura de https://esporteclubesolimoes.com.br/noticias/ em 2026-12-11"
+    "legenda": "Notícias do clube e na imprensa"
    }
   ],
   "link": "https://esporteclubesolimoes.com.br",

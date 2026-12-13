@@ -1625,7 +1625,7 @@ p.mute,.pm-lead,.pv-lead{margin-bottom:16px!important}
 .cl-case .cimg.cl-logo img{object-fit:contain;padding:12%;box-sizing:border-box}
 .cl-case .cimg.cl-avatar img{object-fit:contain;width:auto;height:100%;margin:0 auto}
 .cl-case .cimg.cl-sem{display:grid;place-items:center;font:400 40px var(--display);color:var(--yellow)}
-.cl-case .cl-faz{display:block;margin:6px 0 0;font-size:14px;line-height:1.35;color:var(--mute)}
+.cl-case .cl-faz{display:block;margin:6px 0 0;font-size:14px;line-height:1.35;color:inherit;opacity:.85}
 .cl-case .cl-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:12px;align-items:center}
 .cl-case .cl-ig{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 4px;font:500 12px var(--mono);color:inherit;text-decoration:underline;text-underline-offset:3px}
 #caseCount{margin:12px 0 18px}
@@ -1706,3 +1706,7 @@ p.mute,.band p{line-height:1.45}
 .cl-case .cl-ig{max-width:100%;min-width:0}
 .cl-case .cl-ig span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 @media(max-width:860px){#allCases .cl-case h3.ct,#homeCases .cl-case h3.ct{font-size:clamp(13px,3.5vw,15px)!important;overflow-wrap:normal;hyphens:manual}}
+/* entrada da grade sem escala (a escala .985 mudava a largura medida dos titulos durante a transicao) */
+@keyframes gridIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.cl-case .cl-ig span{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
+@media(max-width:430px){.cgrid .cl-case{flex:0 0 min(78vw,260px)!important;width:min(78vw,260px)!important}}

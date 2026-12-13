@@ -91,7 +91,7 @@ document.addEventListener('click',function(e){
 /* ---- "ver mais" nas listas longas do celular (IA e Software): mostra 8 projetos e abre o resto sob demanda ---- */
 (function(){
   var g=document.getElementById('swGrid');if(!g||!g.parentNode)return;
-  var b=document.createElement('button');b.type='button';b.className='btn ghost vermais';b.id='swMais';b.setAttribute('aria-expanded','false');b.textContent='Ver mais projetos';
+  var b=document.createElement('button');b.type='button';b.className='btn ghost vermais';b.id='swMais';b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','swGrid');b.textContent='Ver mais projetos';
   g.insertAdjacentElement('afterend',b);
   function sync(){var mob=window.innerWidth<=860,n=g.children.length;b.hidden=!(mob&&n>8);if(b.hidden||g.classList.contains('open')){b.hidden=b.hidden}}
   b.addEventListener('click',function(){var o=g.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Ver menos':'Ver mais projetos ('+(g.children.length-8)+')'});

@@ -14,7 +14,7 @@ var IGSVG='<svg class="qc-igi" viewBox="0 0 24 24" width="16" height="16" aria-h
 
 function retido(c){return [c.status_publicacao,c.autorizacao_uso,c.privacidade,c.retido_confirmar_dono===true?'retido_confirmar_dono':''].indexOf('retido_confirmar_dono')>-1}
 function norm(c){
-  var f=FULL[c.slug]||{},o={slug:c.slug,nome:c.nome,semIg:/sem instagram/i.test(c.nota_instagram||''),sigla:c.sigla||f.sigla||null,nfotos:((f.fotos||[]).filter(function(x){return x&&(x.arquivo||x.thumb)}).length),cat:c.categoria||f.categoria||'empresa',segmento:c.segmento||f.segmento||null,retido:retido(c)||retido(f)};
+  var f=FULL[c.slug]||{},o={slug:c.slug,nome:c.nome,semIg:!!c.sem_instagram||/sem instagram/i.test(c.nota_instagram||''),sigla:c.sigla||f.sigla||null,nfotos:((f.fotos||[]).filter(function(x){return x&&(x.arquivo||x.thumb)}).length),cat:c.categoria||f.categoria||'empresa',segmento:c.segmento||f.segmento||null,retido:retido(c)||retido(f)};
   var ig=c.instagram||f.instagram||{status:c.instagram_status||'aguardando_dono'};
   o.ig={status:ig.status||c.instagram_status||'aguardando_dono',handle:ig.handle||null,url:ig.url||null,outros:(ig.outros||[]).filter(function(x){return x&&x.handle&&igOk(x.url)})};
   if(o.retido){o.ig={status:'aguardando_dono'};o.img=null;return o}
