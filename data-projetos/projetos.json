@@ -80,38 +80,6 @@
   "sem_print_publico": false
  },
  {
-  "slug": "ellae",
-  "nome": "Ellae",
-  "tipo": "app mobile",
-  "resumo": "Rede social so para mulheres verificadas, para conhecer gente perto e organizar encontros presenciais com seguranca, com eventos, comunidade e SOS.",
-  "stack": [
-   "Flutter",
-   "Dart",
-   "Firebase",
-   "iOS",
-   "Android"
-  ],
-  "status": "terminado",
-  "ano": 2026,
-  "imagens": [
-   {
-    "arquivo": "assets/projetos/ellae/01.webp",
-    "thumb": "assets/projetos/ellae/01-thumb.webp",
-    "legenda": "Arte da ficha da loja (ilustracao de divulgacao, nao e tela do app)"
-   },
-   {
-    "arquivo": "assets/projetos/ellae/02.webp",
-    "thumb": "assets/projetos/ellae/02-thumb.webp",
-    "legenda": "Arte da ficha da loja: perfis verificados"
-   }
-  ],
-  "link": "https://ellae.app",
-  "autorizacao": "proprio",
-  "repo_privado": true,
-  "ordem": 3,
-  "sem_print_publico": false
- },
- {
   "slug": "torque",
   "nome": "Torque",
   "tipo": "software/portal",
